@@ -3490,5 +3490,77 @@
   "credit": "Szaaman",
   "title": "Gold Ingots on white background.jpg",
   "he": "מטילי זהב"
+ },
+ "2026-11-29|spain": {
+  "src": "img/2026-11-29-spain.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Palacio_de_las_Cortes,_Madrid_(Ank_Kumar,_Infosys_Limited)_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Ank Kumar",
+  "title": "Palacio de las Cortes, Madrid (Ank Kumar, Infosys Limited) 01.jpg",
+  "he": "בניין הפרלמנט הספרדי במדריד",
+  "pending": true
+ },
+ "2026-11-29|opec": {
+  "src": "img/2026-11-29-opec.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vienna_OPEC_Headquarters_(9812748993).jpg",
+  "license": "CC0",
+  "credit": "Gary Todd from Xinzheng, China",
+  "title": "Vienna OPEC Headquarters (9812748993).jpg",
+  "he": "מטה אופ״ק בווינה",
+  "pending": true
+ },
+ "2026-11-29|china": {
+  "src": "img/2026-11-29-china.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taipei-101-Tower-01.jpg",
+  "license": "CC BY-SA 3.0",
+  "credit": "CEphoto, Uwe Aranas",
+  "title": "Taipei Taiwan Taipei-101-Tower-01.jpg",
+  "he": "מגדל טאיפיי 101",
+  "pending": true
+ },
+ "2026-11-29|china-politics": {
+  "src": "img/2026-11-29-china-politics.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pudong_Shanghai_November_2017_panorama.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "King of Hearts",
+  "title": "Pudong Shanghai November 2017 panorama.jpg",
+  "he": "קו הרקיע של שנגחאי מהבונד",
+  "pending": true
+ },
+ "2026-11-29|libya-front": {
+  "src": "img/2026-11-29-libya-front.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ivanovets_corvette_2012_G1.jpg",
+  "license": "CC BY 4.0",
+  "credit": "George Chernilevsky",
+  "title": "Ivanovets corvette 2012 G1.jpg",
+  "he": "קורבטה של הצי הרוסי",
+  "pending": true
+ },
+ "2026-11-29|shekel": {
+  "src": "img/2026-11-29-shekel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Israel.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "אורי פרקש",
+  "title": "Bank of Israel.jpg",
+  "he": "בניין בנק ישראל בירושלים",
+  "pending": true
+ },
+ "2026-11-29|yemen": {
+  "src": "img/2026-11-29-yemen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_City_Market,_Sanaa_(10035332343).jpg",
+  "license": "CC BY-SA 2.0",
+  "credit": "Rod Waddington from Kergunyah, Australia",
+  "title": "Old City Market, Sanaa (10035332343).jpg",
+  "he": "העיר העתיקה של צנעא",
+  "pending": true
+ },
+ "2026-11-29|us-cyber": {
+  "src": "img/2026-11-29-us-cyber.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Pentagon_during_rescue_operations_post-September_11_attack.JPEG",
+  "license": "Public domain",
+  "credit": "TSGT CEDRIC H. RUDISILL, USAF",
+  "title": "Aerial view of the Pentagon during rescue operations post-September 11 attack.JPEG",
+  "he": "בניין הפנטגון ממבט אווירי",
+  "pending": true
  }
 }
