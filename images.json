@@ -3545,16 +3545,9 @@
   "license": "CC BY-SA 3.0",
   "credit": "Hamza Shiban",
   "title": "Old City Of Sanaa (95129511).jpeg",
-  "he": "העיר העתיקה של צנעא",
-  "pending": true
+  "he": "העיר העתיקה של צנעא"
  },
  "2026-11-29|us-cyber": {
-  "src": "img/2026-11-29-us-cyber.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Pentagon_9-11.jpg",
-  "license": "Public domain",
-  "credit": "Air Force Tech. Sgt. Cedric H. Rudisill",
-  "title": "Pentagon 9-11.jpg",
-  "he": "בניין הפנטגון ממבט אווירי",
-  "pending": true
+  "none": true
  }
 }
