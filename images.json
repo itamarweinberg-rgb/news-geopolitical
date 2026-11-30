@@ -3591,22 +3591,10 @@
   "he": "מפגש הנילוס הכחול והלבן בחרטום"
  },
  "2026-11-30|ratehikes": {
-  "src": "img/2026-11-30-ratehikes.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Shinhan_Bank_20190608_001.jpg",
-  "license": "CC BY-SA 4.0",
-  "credit": "Mobius6",
-  "title": "Shinhan Bank 20190608 001.jpg",
-  "he": "מטה הבנק המרכזי של קוריאה בסיאול",
-  "pending": true
+  "none": true
  },
  "2026-11-30|ukraine": {
-  "src": "img/2026-11-30-ukraine.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Derzhprom_building_-_Blacked_out.jpg",
-  "license": "CC BY-SA 4.0",
-  "credit": "Photo by Ekaterina Polischuk\nBlacked out by Atoly",
-  "title": "Derzhprom building - Blacked out.jpg",
-  "he": "בניין דרז׳פרום בחרקוב",
-  "pending": true
+  "none": true
  },
  "2026-11-30|rare-earths": {
   "src": "img/2026-11-30-rare-earths.jpg",
@@ -3614,8 +3602,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "Squishyhippie",
   "title": "Bayan Obo.jpg",
-  "he": "מכרה באיאן אובו במונגוליה הפנימית",
-  "pending": true
+  "he": "מכרה באיאן אובו במונגוליה הפנימית, מהחלל"
  },
  "2026-11-30|wallstreet": {
   "src": "img/2026-11-30-wallstreet.jpg",
@@ -3623,7 +3610,6 @@
   "license": "CC BY 4.0",
   "credit": "S h y numis",
   "title": "Skyline of Yeouido, a prominent finance district in Seoul.jpg",
-  "he": "קו הרקיע של יואידו בסיאול",
-  "pending": true
+  "he": "קו הרקיע של יואידו בסיאול"
  }
 }
