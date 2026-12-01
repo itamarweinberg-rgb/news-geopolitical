@@ -3611,5 +3611,77 @@
   "credit": "S h y numis",
   "title": "Skyline of Yeouido, a prominent finance district in Seoul.jpg",
   "he": "קו הרקיע של יואידו בסיאול"
+ },
+ "2026-12-01|hormuz": {
+  "src": "img/2026-12-01-hormuz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_(MODIS_2020-12-04).jpg",
+  "license": "Public domain",
+  "credit": "MODIS Land Rapid Response Team, NASA GSFC",
+  "title": "Strait of Hormuz (MODIS 2020-12-04).jpg",
+  "he": "מצר הורמוז מהחלל",
+  "pending": true
+ },
+ "2026-12-01|ratehikes": {
+  "src": "img/2026-12-01-ratehikes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wall_Street_-_New_York_Stock_Exchange.jpg",
+  "license": "CC BY-SA 3.0",
+  "credit": "Carlos Delgado",
+  "title": "Wall Street - New York Stock Exchange.jpg",
+  "he": "בניין הבורסה של ניו יורק",
+  "pending": true
+ },
+ "2026-12-01|yemen": {
+  "src": "img/2026-12-01-yemen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jeddah_Islamic_Port.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Meshari Alawfi",
+  "title": "Jeddah Islamic Port.jpg",
+  "he": "נמל ג׳דה בערב הסעודית",
+  "pending": true
+ },
+ "2026-12-01|falklands": {
+  "src": "img/2026-12-01-falklands.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hamburg.IntSeegerichtshof.Elbseite.wmt.jpg",
+  "license": "CC BY-SA 3.0",
+  "credit": "Wmeinhart",
+  "title": "Hamburg.IntSeegerichtshof.Elbseite.wmt.jpg",
+  "he": "בניין בית הדין לחוק הים בהמבורג",
+  "pending": true
+ },
+ "2026-12-01|iraq-militias": {
+  "src": "img/2026-12-01-iraq-militias.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kirkuk_citadel.jpg",
+  "license": "Public domain",
+  "credit": "Chad.r.hill at English Wikipedia",
+  "title": "Kirkuk citadel.jpg",
+  "he": "שדה הנפט בכירכוכ",
+  "pending": true
+ },
+ "2026-12-01|china-economy": {
+  "src": "img/2026-12-01-china-economy.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pudong_Shanghai_November_2017_panorama.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "King of Hearts",
+  "title": "Pudong Shanghai November 2017 panorama.jpg",
+  "he": "קו הרקיע של פודונג בשנגחאי",
+  "pending": true
+ },
+ "2026-12-01|swiss-arms": {
+  "src": "img/2026-12-01-swiss-arms.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bern_Federal_Palace_Central_Dome_2019-10-16_18-43.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Axel Tschentscher",
+  "title": "Bern Federal Palace Central Dome 2019-10-16 18-43.jpg",
+  "he": "ארמון הפדרלי בברן",
+  "pending": true
+ },
+ "2026-12-01|lebanon": {
+  "src": "img/2026-12-01-lebanon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grand_Serail,_Government_Palace,_Beirut.jpg",
+  "license": "CC BY-SA 2.0",
+  "credit": "Pjposullivan1",
+  "title": "Grand Serail, Government Palace, Beirut.jpg",
+  "he": "הסראיה הגדולה, משרד ראש הממשלה בביירות",
+  "pending": true
  }
 }
