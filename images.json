@@ -3618,8 +3618,7 @@
   "license": "Public domain",
   "credit": "MODIS Land Rapid Response Team, NASA GSFC",
   "title": "Strait of Hormuz (MODIS 2020-12-04).jpg",
-  "he": "מצר הורמוז מהחלל",
-  "pending": true
+  "he": "מצר הורמוז מהחלל"
  },
  "2026-12-01|ratehikes": {
   "src": "img/2026-12-01-ratehikes.jpg",
@@ -3627,8 +3626,7 @@
   "license": "CC BY-SA 3.0",
   "credit": "Carlos Delgado",
   "title": "Wall Street - New York Stock Exchange.jpg",
-  "he": "בניין הבורסה של ניו יורק",
-  "pending": true
+  "he": "בניין הבורסה של ניו יורק"
  },
  "2026-12-01|yemen": {
   "src": "img/2026-12-01-yemen.jpg",
@@ -3636,8 +3634,7 @@
   "license": "CC BY 4.0",
   "credit": "Meshari Alawfi",
   "title": "Jeddah Islamic Port.jpg",
-  "he": "נמל ג׳דה בערב הסעודית",
-  "pending": true
+  "he": "נמל ג׳דה בערב הסעודית"
  },
  "2026-12-01|falklands": {
   "src": "img/2026-12-01-falklands.jpg",
@@ -3645,8 +3642,7 @@
   "license": "CC BY-SA 3.0",
   "credit": "Wmeinhart",
   "title": "Hamburg.IntSeegerichtshof.Elbseite.wmt.jpg",
-  "he": "בניין בית הדין לחוק הים בהמבורג",
-  "pending": true
+  "he": "בניין בית הדין לחוק הים בהמבורג"
  },
  "2026-12-01|iraq-militias": {
   "src": "img/2026-12-01-iraq-militias.jpg",
@@ -3654,8 +3650,7 @@
   "license": "Public domain",
   "credit": "Chad.r.hill at English Wikipedia",
   "title": "Kirkuk citadel.jpg",
-  "he": "שדה הנפט בכירכוכ",
-  "pending": true
+  "he": "מצודת כירכוכ בצפון עיראק"
  },
  "2026-12-01|china-economy": {
   "src": "img/2026-12-01-china-economy.jpg",
@@ -3663,8 +3658,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "King of Hearts",
   "title": "Pudong Shanghai November 2017 panorama.jpg",
-  "he": "קו הרקיע של פודונג בשנגחאי",
-  "pending": true
+  "he": "קו הרקיע של פודונג בשנגחאי"
  },
  "2026-12-01|swiss-arms": {
   "src": "img/2026-12-01-swiss-arms.jpg",
@@ -3672,8 +3666,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "Axel Tschentscher",
   "title": "Bern Federal Palace Central Dome 2019-10-16 18-43.jpg",
-  "he": "ארמון הפדרלי בברן",
-  "pending": true
+  "he": "ארמון הפדרלי בברן"
  },
  "2026-12-01|lebanon": {
   "src": "img/2026-12-01-lebanon.jpg",
@@ -3681,7 +3674,9 @@
   "license": "CC BY-SA 2.0",
   "credit": "Pjposullivan1",
   "title": "Grand Serail, Government Palace, Beirut.jpg",
-  "he": "הסראיה הגדולה, משרד ראש הממשלה בביירות",
-  "pending": true
+  "he": "הסראיה הגדולה, משרד ראש הממשלה בביירות"
+ },
+ "2026-12-01|ukraine": {
+  "none": true
  }
 }
