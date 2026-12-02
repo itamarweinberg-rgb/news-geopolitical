@@ -3749,8 +3749,7 @@
   "license": "CC0",
   "credit": "Unknown authorUnknown author",
   "title": "Baabda-entree2.jpg",
-  "he": "ארמון הנשיאות בבעבדא",
-  "pending": true
+  "he": "ארמון הנשיאות בבעבדא"
  },
  "2026-12-02|gaza": {
   "src": "img/2026-12-02-gaza.jpg",
@@ -3758,7 +3757,6 @@
   "license": "Public domain",
   "credit": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
   "title": "ISS062-E-124837 - View of Earth - Jerusalem - Kiryat Gat - Gaza Strip - Ashdod - Mediterranean Sea (cropped).jpg",
-  "he": "רצועת עזה מהחלל",
-  "pending": true
+  "he": "רצועת עזה מהחלל"
  }
 }
