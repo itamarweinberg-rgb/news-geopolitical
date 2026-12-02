@@ -3742,5 +3742,23 @@
   "credit": "Julian Herzog (Website)",
   "title": "Riksdagshuset Parliament House Kungliga Operan Stockholm 2016 02.jpg",
   "he": "בניין הפרלמנט השוודי בשטוקהולם"
+ },
+ "2026-12-02|lebanon": {
+  "src": "img/2026-12-02-lebanon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Baabda-entree2.jpg",
+  "license": "CC0",
+  "credit": "Unknown authorUnknown author",
+  "title": "Baabda-entree2.jpg",
+  "he": "ארמון הנשיאות בבעבדא",
+  "pending": true
+ },
+ "2026-12-02|gaza": {
+  "src": "img/2026-12-02-gaza.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ISS062-E-124837_-_View_of_Earth_-_Jerusalem_-_Kiryat_Gat_-_Gaza_Strip_-_Ashdod_-_Mediterranean_Sea_(cropped).jpg",
+  "license": "Public domain",
+  "credit": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+  "title": "ISS062-E-124837 - View of Earth - Jerusalem - Kiryat Gat - Gaza Strip - Ashdod - Mediterranean Sea (cropped).jpg",
+  "he": "רצועת עזה מהחלל",
+  "pending": true
  }
 }
