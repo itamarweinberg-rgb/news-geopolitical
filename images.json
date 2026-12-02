@@ -3678,5 +3678,95 @@
  },
  "2026-12-01|ukraine": {
   "none": true
+ },
+ "2026-12-02|hormuz": {
+  "src": "img/2026-12-02-hormuz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_(MODIS_2020-12-04).jpg",
+  "license": "Public domain",
+  "credit": "MODIS Land Rapid Response Team, NASA GSFC",
+  "title": "Strait of Hormuz (MODIS 2020-12-04).jpg",
+  "he": "מצר הורמוז מהחלל",
+  "pending": true
+ },
+ "2026-12-02|ratehikes": {
+  "src": "img/2026-12-02-ratehikes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
+  "license": "Public domain",
+  "credit": "Federalreserve",
+  "title": "Eccles Building (26088200676).jpg",
+  "he": "בניין הפדרל ריזרב בוושינגטון",
+  "pending": true
+ },
+ "2026-12-02|berkshire": {
+  "src": "img/2026-12-02-berkshire.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kiewit_Plaza_Omaha.jpg",
+  "license": "CC BY-SA 3.0",
+  "credit": "JonClee86",
+  "title": "Kiewit Plaza Omaha.jpg",
+  "he": "בניין המשרדים של ברקשייר באומהה",
+  "pending": true
+ },
+ "2026-12-02|lebanon": {
+  "src": "img/2026-12-02-lebanon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%CE%A0%CE%B5%CF%81%CE%B9%CE%BF%CE%B4%CE%B5%CE%AF%CE%B1_%CE%A5%CE%A0%CE%95%CE%9E,_%CE%BA._%CE%94._%CE%94%CF%81%CE%BF%CF%8D%CF%84%CF%83%CE%B1,_%CF%83%CF%84%CE%B7_%CE%9C%CE%AD%CF%83%CE%B7_%CE%91%CE%BD%CE%B1%CF%84%CE%BF%CE%BB%CE%AE_%CE%9B%CE%AF%CE%B2%CE%B1%CE%BD%CE%BF%CF%82_-_Foreign_Minister,_Mr._D._Droutsas_Tours_Middle_East_Lebanon_(5101874659).jpg",
+  "license": "CC BY-SA 2.0",
+  "credit": "Υπουργείο Εξωτερικών",
+  "title": "Περιοδεία ΥΠΕΞ, κ. Δ. Δρούτσα, στη Μέση Ανατολή Λίβανος - Foreign Minister, Mr. D. Droutsas Tours Middle East Lebanon (5101874659).jpg",
+  "he": "ארמון הנשיאות בבעבדא",
+  "pending": true
+ },
+ "2026-12-02|nkorea": {
+  "src": "img/2026-12-02-nkorea.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Auditorium_of_the_Great_Hall_of_the_People-20131231-RM-192738.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Ermell",
+  "title": "Auditorium of the Great Hall of the People-20131231-RM-192738.jpg",
+  "he": "היכל העם הגדול בבייג׳ינג",
+  "pending": true
+ },
+ "2026-12-02|gaza": {
+  "src": "img/2026-12-02-gaza.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fires_in_Israel_and_the_Gaza_strip_-_7_October_2023_(53245908850).jpg",
+  "license": "CC BY 2.0",
+  "credit": "Pierre Markuse",
+  "title": "Fires in Israel and the Gaza strip - 7 October 2023 (53245908850).jpg",
+  "he": "רצועת עזה מהחלל",
+  "pending": true
+ },
+ "2026-12-02|drc": {
+  "src": "img/2026-12-02-drc.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lake_Tanganyika.jpg",
+  "license": "CC BY-SA 3.0",
+  "credit": "Orrling",
+  "title": "Lake Tanganyika.jpg",
+  "he": "אגם טנגניקה",
+  "pending": true
+ },
+ "2026-12-02|nvidia-stake": {
+  "src": "img/2026-12-02-nvidia-stake.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Coolcaesar",
+  "title": "NVIDIA Headquarters.jpg",
+  "he": "מטה אנבידיה בסנטה קלרה",
+  "pending": true
+ },
+ "2026-12-02|un-chief": {
+  "src": "img/2026-12-02-un-chief.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shore_of_the_East_River_with_Headquarters_of_the_United_Nations,_New_York_City,_20231005_1132_2230.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Jakub Hałun",
+  "title": "Shore of the East River with Headquarters of the United Nations, New York City, 20231005 1132 2230.jpg",
+  "he": "מטה האו״ם בניו יורק",
+  "pending": true
+ },
+ "2026-12-02|sweden": {
+  "src": "img/2026-12-02-sweden.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Riksdagshuset_Parliament_House_Kungliga_Operan_Stockholm_2016_02.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Julian Herzog (Website)",
+  "title": "Riksdagshuset Parliament House Kungliga Operan Stockholm 2016 02.jpg",
+  "he": "בניין הפרלמנט השוודי בשטוקהולם",
+  "pending": true
  }
 }
