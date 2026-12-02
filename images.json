@@ -3750,5 +3750,14 @@
   "credit": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
   "title": "ISS062-E-124837 - View of Earth - Jerusalem - Kiryat Gat - Gaza Strip - Ashdod - Mediterranean Sea (cropped).jpg",
   "he": "רצועת עזה מהחלל"
+ },
+ "2026-12-02|nkorea": {
+  "src": "img/2026-12-02-nkorea.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_Beijing_China.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Philip Nalangan",
+  "title": "Great Hall of the People Beijing China.jpg",
+  "he": "היכל העם הגדול בבייג׳ינג",
+  "pending": true
  }
 }
