@@ -3822,5 +3822,32 @@
   "credit": "RomanDeckert",
   "title": "UN-Palais-WoodrowWilson Geneva 15112020.jpg",
   "he": "מטה נציבות זכויות האדם של האו״ם בז׳נבה"
+ },
+ "2026-12-03|nvidia-stake": {
+  "src": "img/2026-12-03-nvidia-stake.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Coolcaesar",
+  "title": "NVIDIA Headquarters.jpg",
+  "he": "מטה אנבידיה בסנטה קלרה",
+  "pending": true
+ },
+ "2026-12-03|mexico": {
+  "src": "img/2026-12-03-mexico.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:National_Guard_of_Mexico_2.jpg",
+  "license": "CC BY 3.0",
+  "credit": "Notimex",
+  "title": "National Guard of Mexico 2.jpg",
+  "he": "חיילי המשמר הלאומי של מקסיקו",
+  "pending": true
+ },
+ "2026-12-03|chile": {
+  "src": "img/2026-12-03-chile.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Santander_Estaci%C3%B3n_Central,_Santiago_20240528.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Carlos Figueroa Rojas",
+  "title": "Santander Estación Central, Santiago 20240528.jpg",
+  "he": "בניין הבנק המרכזי של צ׳ילה בסנטיאגו",
+  "pending": true
  }
 }
