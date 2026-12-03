@@ -568,7 +568,7 @@ function story(s,i,prevDays,next,tagged,toMore){
   const prevList=prev.length?`<div class="prev">בימים הקודמים:<ul>${prev.map(([d,j])=>`<li><button type="button" data-goto="${d.date}|s${j+1}">${shortDate(d.date)}</button> · ${esc(d.stories[j].title)}</li>`).join("")}</ul></div>`:"";
   let ph=IMG[DATA.briefings[idx].date+"|"+s.topic];
   if(ph&&(ph.pending||ph.none))ph=null;
-  const photo=ph?`<figure class="photo"><img src="${esc(ph.src)}" alt="" loading="lazy"><figcaption>${ph.he?`<b>${esc(ph.he)}</b>`:""}<span>תמונת ארכיון להמחשה · <a href="${esc(ph.page)}" target="_blank" rel="noopener">צילום: ${esc(ph.credit)}, ${esc(ph.license)}</a></span></figcaption></figure>`
+  const photo=ph?`<figure class="photo"><img src="${esc(ph.src)}" style="object-position:${esc(ph.pos||"50% 30%")}" alt="" loading="lazy"><figcaption>${ph.he?`<b>${esc(ph.he)}</b>`:""}<span>תמונת ארכיון להמחשה · <a href="${esc(ph.page)}" target="_blank" rel="noopener">צילום: ${esc(ph.credit)}, ${esc(ph.license)}</a></span></figcaption></figure>`
     // No approved photo: a wide map of the region stands in, so every story opens with a picture.
     :`<figure class="photo mapban"><svg id="ban${i}" viewBox="0 0 1000 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="מפה: ${esc(s.loc.place)}"></svg><figcaption><b>${esc(s.loc.place)}</b><span>מפת האזור</span></figcaption></figure>`;
   return `<article class="story fade" id="s${i+1}">

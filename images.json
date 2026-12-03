@@ -3797,7 +3797,8 @@
   "license": "CC BY 2.0",
   "credit": "總統府 (Office of the President of Taiwan)",
   "title": "Former U.S. Vice President Mike Pence meets with Taiwan President Lai Ching-te, 2025 (54271236999).jpg",
-  "he": "נשיא טייוואן לאי צ׳ינג-טה (מימין) עם סגן הנשיא האמריקאי לשעבר מייק פנס, 2025"
+  "he": "נשיא טייוואן לאי צ׳ינג-טה (מימין) עם סגן הנשיא האמריקאי לשעבר מייק פנס, 2025",
+  "pos": "50% 10%"
  },
  "2026-12-03|canada": {
   "src": "img/2026-12-03-canada.jpg",
@@ -3837,7 +3838,8 @@
   "license": "CC BY 3.0",
   "credit": "Notimex",
   "title": "National Guard of Mexico 2.jpg",
-  "he": "חיילי המשמר הלאומי של מקסיקו"
+  "he": "חיילי המשמר הלאומי של מקסיקו",
+  "pos": "50% 10%"
  },
  "2026-12-03|chile": {
   "none": true
