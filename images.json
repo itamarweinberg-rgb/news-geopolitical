@@ -3813,35 +3813,7 @@
   "license": "CC BY-SA 2.0",
   "credit": "Υπουργείο Εξωτερικών",
   "title": "Συνάντηση Γ.Γ. ΔΟΣ και ΑΣ Π. Μίχαλου με Υπουργό Επικρατείας για Εξωτερικά Θέματα των ΗΑΕ Anwar Gargash (9183393188).jpg",
-  "he": "אנואר גרגאש, יועץ נשיא האמירויות",
-  "pending": true
- },
- "2026-12-03|nvidia-stake": {
-  "src": "img/2026-12-03-nvidia-stake.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_001.jpg",
-  "license": "CC BY 4.0",
-  "credit": "Anders Eidesvik",
-  "title": "Jensen huang stanford 2026-04-30 001.jpg",
-  "he": "ג׳נסן הואנג, מנכ״ל אנבידיה",
-  "pending": true
- },
- "2026-12-03|mexico": {
-  "src": "img/2026-12-03-mexico.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_(PVEM),_elecciones_2024_GTO.jpg",
-  "license": "CC BY-SA 4.0",
-  "credit": "Juan Carlos Fonseca Mata",
-  "title": "Claudia Sheinbaum (PVEM), elecciones 2024 GTO.jpg",
-  "he": "נשיאת מקסיקו קלאודיה שיינבאום",
-  "pending": true
- },
- "2026-12-03|chile": {
-  "src": "img/2026-12-03-chile.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Rosanna_Station2.jpg",
-  "license": "Public domain",
-  "credit": "Ottre",
-  "title": "Rosanna Station2.jpg",
-  "he": "נגידת הבנק המרכזי של צ׳ילה רוסנה קוסטה",
-  "pending": true
+  "he": "אנואר גרגאש, יועץ נשיא האמירויות (משמאל)"
  },
  "2026-12-03|lebanon": {
   "src": "img/2026-12-03-lebanon.jpg",
@@ -3849,7 +3821,6 @@
   "license": "CC BY-SA 4.0",
   "credit": "RomanDeckert",
   "title": "UN-Palais-WoodrowWilson Geneva 15112020.jpg",
-  "he": "מטה נציבות זכויות האדם של האו״ם בז׳נבה",
-  "pending": true
+  "he": "מטה נציבות זכויות האדם של האו״ם בז׳נבה"
  }
 }
