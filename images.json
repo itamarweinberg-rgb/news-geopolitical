@@ -3843,5 +3843,86 @@
  },
  "2026-12-03|chile": {
   "none": true
+ },
+ "2026-12-04|oil-surplus": {
+  "src": "img/2026-12-04-oil-surplus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Oil_pumpjack_in_the_Permian_Basin.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Quintin Soloviev",
+  "title": "Oil pumpjack in the Permian Basin.jpg",
+  "he": "משאבת נפט באגן פרמיאן בטקסס",
+  "pending": true
+ },
+ "2026-12-04|pqc": {
+  "src": "img/2026-12-04-pqc.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg",
+  "license": "Public domain",
+  "credit": "National Security Agency",
+  "title": "National Security Agency headquarters, Fort Meade, Maryland.jpg",
+  "he": "מטה הסוכנות לביטחון לאומי בפורט מיד",
+  "pending": true
+ },
+ "2026-12-04|india": {
+  "src": "img/2026-12-04-india.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg",
+  "license": "CC BY-SA 3.0",
+  "credit": "Cididity Hat",
+  "title": "Mumbai Skyline at Night.jpg",
+  "he": "קו הרקיע של מומבאי",
+  "pending": true
+ },
+ "2026-12-04|ecb": {
+  "src": "img/2026-12-04-ecb.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "DXR",
+  "title": "Seat of the European Central Bank and Frankfurt Skyline at dawn 20150422 1.jpg",
+  "he": "מטה הבנק המרכזי האירופי בפרנקפורט",
+  "pending": true
+ },
+ "2026-12-04|cobalt": {
+  "src": "img/2026-12-04-cobalt.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cobalt_ore_2.jpg",
+  "license": "CC BY 3.0",
+  "credit": "Hi-Res Images of\n\nChemical Elements",
+  "title": "Cobalt ore 2.jpg",
+  "he": "עפרת קובלט",
+  "pending": true
+ },
+ "2026-12-04|mercosur": {
+  "src": "img/2026-12-04-mercosur.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lulamilei.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Gobierno argentino",
+  "title": "Lulamilei.jpg",
+  "he": "חאבייר מיליי ולואיס אינסיו לולה דה סילבה",
+  "pending": true
+ },
+ "2026-12-04|japan-defense": {
+  "src": "img/2026-12-04-japan-defense.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E6%88%9022%E5%B9%B4%E5%BA%A6%E8%A6%B3%E9%96%B2%E5%BC%8F(H22_Parade_of_Self-Defense_Force)_(10219198174).jpg",
+  "license": "CC BY 2.0",
+  "credit": "JGSDF",
+  "title": "平成22年度観閲式(H22 Parade of Self-Defense Force) (10219198174).jpg",
+  "he": "משגר טילים של כוח ההגנה העצמית היבשתי של יפן",
+  "pending": true
+ },
+ "2026-12-04|nvidia-stake": {
+  "src": "img/2026-12-04-nvidia-stake.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_025.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Anders Eidesvik",
+  "title": "Jensen huang stanford 2026-04-30 025.jpg",
+  "he": "מנכ״ל אנבידיה ג׳נסן הואנג",
+  "pending": true
+ },
+ "2026-12-04|em-fx": {
+  "src": "img/2026-12-04-em-fx.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Arquivo_da_Ag%C3%AAncia_Brasil_-_Bras%C3%ADlia_01.jpg",
+  "license": "CC BY 3.0 br",
+  "credit": "Arquivo/Agência Brasil",
+  "title": "Arquivo da Agência Brasil - Brasília 01.jpg",
+  "he": "מטה הבנק המרכזי של ברזיל בברזיליה",
+  "pending": true
  }
 }
