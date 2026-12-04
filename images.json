@@ -3900,26 +3900,7 @@
   "license": "CC BY 4.0",
   "credit": "Vyacheslav Argenberg",
   "title": "General Post Office and Reserve Bank of India, Kolkata, India.jpg",
-  "he": "בניין הבנק המרכזי של הודו",
-  "pending": true
- },
- "2026-12-04|mercosur": {
-  "src": "img/2026-12-04-mercosur.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Faurie_en_la_LIV_Cumbre_de_Presidentes_del_Mercosur.jpg",
-  "license": "CC BY 2.0",
-  "credit": "Cancillería Argentina",
-  "title": "Faurie en la LIV Cumbre de Presidentes del Mercosur.jpg",
-  "he": "נשיאי מדינות מרקוסור בפסגה",
-  "pending": true
- },
- "2026-12-04|nvidia-stake": {
-  "src": "img/2026-12-04-nvidia-stake.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Nvidia_Keynote_CES_2025.jpg",
-  "license": "CC BY-SA 4.0",
-  "credit": "Joseph Zadeh",
-  "title": "Jensen Huang Nvidia Keynote CES 2025.jpg",
-  "he": "מנכ״ל אנבידיה ג׳נסן הואנג",
-  "pending": true
+  "he": "בניין הבנק המרכזי של הודו בקולקטה (מימין)"
  },
  "2026-12-04|wallstreet": {
   "src": "img/2026-12-04-wallstreet.jpg",
@@ -3928,6 +3909,9 @@
   "credit": "Carlos Delgado",
   "title": "Wall Street - New York Stock Exchange.jpg",
   "he": "בניין הבורסה לניירות ערך בניו יורק",
-  "pending": true
+  "pos": "50% 20%"
+ },
+ "2026-12-04|mercosur": {
+  "none": true
  }
 }
