@@ -3913,5 +3913,14 @@
  },
  "2026-12-04|mercosur": {
   "none": true
+ },
+ "2026-12-04|nvidia-stake": {
+  "src": "img/2026-12-04-nvidia-stake.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Coolcaesar",
+  "title": "NVIDIA Headquarters.jpg",
+  "he": "מטה אנבידיה בסנטה קלרה",
+  "pending": true
  }
 }
