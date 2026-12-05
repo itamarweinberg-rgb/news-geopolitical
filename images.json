@@ -3978,7 +3978,7 @@
   "credit": "Biro Pers, Media dan Informasi Sekretariat Presiden - Kementerian Sekretariat Ne",
   "title": "Presiden Indonesia Prabowo Subianto, Presiden Rusia Vladimir Putin, Presiden Tiongkok Xi Jinping, Pemimpin Tertinggi Korea Utara Kim Jong-un, dan Presiden Kazakstan Kassym-Jomart Tokayev (2025).jpg",
   "he": "קים ג׳ונג און (שני מימין) במצעד בבייג׳ינג, 2025",
-  "pos": "50% 80%"
+  "pos": "50% 50%"
  },
  "2026-12-05|venezuela": {
   "src": "img/2026-12-05-venezuela.jpg",
@@ -4001,16 +4001,10 @@
   "license": "CC BY 4.0",
   "credit": "The Kremlin, Moscow",
   "title": "Abiy Ahmed - 2019.jpg",
-  "he": "ראש ממשלת אתיופיה אביי אחמד",
-  "pending": true
+  "he": "ראש ממשלת אתיופיה אביי אחמד (באמצע), 2019",
+  "pos": "50% 15%"
  },
  "2026-12-05|indonesia": {
-  "src": "img/2026-12-05-indonesia.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Mountain_Pass_Rare_Earth_Mine,_Mountain_Pass,_California_(15469739669).jpg",
-  "license": "CC BY-SA 2.0",
-  "credit": "Ken Lund from Reno, Nevada, USA",
-  "title": "Mountain Pass Rare Earth Mine, Mountain Pass, California (15469739669).jpg",
-  "he": "עפרת יסודות אדמה נדירים",
-  "pending": true
+  "none": true
  }
 }
