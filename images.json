@@ -3994,5 +3994,23 @@
  },
  "2026-12-05|israel-india": {
   "none": true
+ },
+ "2026-12-05|ethiopia": {
+  "src": "img/2026-12-05-ethiopia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Abiy_Ahmed_-_2019.jpg",
+  "license": "CC BY 4.0",
+  "credit": "The Kremlin, Moscow",
+  "title": "Abiy Ahmed - 2019.jpg",
+  "he": "ראש ממשלת אתיופיה אביי אחמד",
+  "pending": true
+ },
+ "2026-12-05|indonesia": {
+  "src": "img/2026-12-05-indonesia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mountain_Pass_Rare_Earth_Mine,_Mountain_Pass,_California_(15469739669).jpg",
+  "license": "CC BY-SA 2.0",
+  "credit": "Ken Lund from Reno, Nevada, USA",
+  "title": "Mountain Pass Rare Earth Mine, Mountain Pass, California (15469739669).jpg",
+  "he": "עפרת יסודות אדמה נדירים",
+  "pending": true
  }
 }
