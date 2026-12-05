@@ -154,6 +154,9 @@ a{color:var(--sea)}
 .story-main{min-width:0}
 .photo{grid-column:1/-1;position:relative;margin:-28px -30px 4px;border-radius:20px 20px 0 0;overflow:hidden;height:clamp(190px,24vw,280px);background:var(--land)}
 .photo img,.photo svg{width:100%;height:100%;object-fit:cover;display:block}
+/* The banner is much wider than any photo, so show the whole photo (never cropped) over a blurred copy of itself. */
+.photo img.bg{position:absolute;inset:0;filter:blur(22px) brightness(.75);transform:scale(1.15)}
+.photo img.main{position:relative;object-fit:contain}
 .photo figcaption{position:absolute;inset-inline:0;bottom:0;padding:22px 16px 8px;font-size:13px;color:#E9EFEE;background:linear-gradient(transparent,rgba(8,14,17,.72))}
 .photo figcaption a{color:inherit}
 .photo figcaption b{display:block;font-weight:600;color:#fff}
@@ -568,7 +571,7 @@ function story(s,i,prevDays,next,tagged,toMore){
   const prevList=prev.length?`<div class="prev">בימים הקודמים:<ul>${prev.map(([d,j])=>`<li><button type="button" data-goto="${d.date}|s${j+1}">${shortDate(d.date)}</button> · ${esc(d.stories[j].title)}</li>`).join("")}</ul></div>`:"";
   let ph=IMG[DATA.briefings[idx].date+"|"+s.topic];
   if(ph&&(ph.pending||ph.none))ph=null;
-  const photo=ph?`<figure class="photo"><img src="${esc(ph.src)}" style="object-position:${esc(ph.pos||"50% 30%")}" alt="" loading="lazy"><figcaption>${ph.he?`<b>${esc(ph.he)}</b>`:""}<span>תמונת ארכיון להמחשה · <a href="${esc(ph.page)}" target="_blank" rel="noopener">צילום: ${esc(ph.credit)}, ${esc(ph.license)}</a></span></figcaption></figure>`
+  const photo=ph?`<figure class="photo"><img class="bg" src="${esc(ph.src)}" alt="" aria-hidden="true"><img class="main" src="${esc(ph.src)}" alt="" loading="lazy"><figcaption>${ph.he?`<b>${esc(ph.he)}</b>`:""}<span>תמונת ארכיון להמחשה · <a href="${esc(ph.page)}" target="_blank" rel="noopener">צילום: ${esc(ph.credit)}, ${esc(ph.license)}</a></span></figcaption></figure>`
     // No approved photo: a wide map of the region stands in, so every story opens with a picture.
     :`<figure class="photo mapban"><svg id="ban${i}" viewBox="0 0 1000 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="מפה: ${esc(s.loc.place)}"></svg><figcaption><b>${esc(s.loc.place)}</b><span>מפת האזור</span></figcaption></figure>`;
   return `<article class="story fade" id="s${i+1}">
