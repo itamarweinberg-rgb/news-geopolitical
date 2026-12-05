@@ -3921,5 +3921,104 @@
   "credit": "Coolcaesar",
   "title": "NVIDIA Headquarters.jpg",
   "he": "מטה אנבידיה בסנטה קלרה"
+ },
+ "2026-12-05|ai-selloff": {
+  "src": "img/2026-12-05-ai-selloff.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pioneer_Building,_San_Francisco_(2019)_-1.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "HaeB",
+  "title": "Pioneer Building, San Francisco (2019) -1.jpg",
+  "he": "מטה OpenAI בסן פרנסיסקו",
+  "pending": true
+ },
+ "2026-12-05|ratehikes": {
+  "src": "img/2026-12-05-ratehikes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
+  "license": "Public domain",
+  "credit": "Federalreserve",
+  "title": "Eccles Building (26088200676).jpg",
+  "he": "בניין הפדרל ריזרב בוושינגטון",
+  "pending": true
+ },
+ "2026-12-05|yemen": {
+  "src": "img/2026-12-05-yemen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_with_Saudi_Crown_Prince_Mohammed_Bin_Salman_and_President_of_Syria_Ahmed_al-Sharaa_(2025).jpg",
+  "license": "Public domain",
+  "credit": "White House",
+  "title": "President Donald Trump with Saudi Crown Prince Mohammed Bin Salman and President of Syria Ahmed al-Sharaa (2025).jpg",
+  "he": "אחמד א-שרע ומוחמד בן סלמאן",
+  "pending": true
+ },
+ "2026-12-05|hormuz": {
+  "src": "img/2026-12-05-hormuz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tim_Scott_and_Scott_Bessent.jpg",
+  "license": "Public domain",
+  "credit": "Senator Tim Scott",
+  "title": "Tim Scott and Scott Bessent.jpg",
+  "he": "שר האוצר האמריקאי סקוט בסנט",
+  "pending": true
+ },
+ "2026-12-05|sarov": {
+  "src": "img/2026-12-05-sarov.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D0%B0%D0%BB_%D0%BF%D0%BE%D0%B3%D0%B8%D0%B1%D1%88%D0%B8%D0%BC_%D0%B2_%D0%90%D1%84%D0%B3%D0%B0%D0%BD%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D0%B5_%D0%B8_%D0%BD%D0%B0_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%BC_%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%D0%B5._%D0%A4%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8C_2024_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+  "license": "CC0",
+  "credit": "Spectre2272",
+  "title": "Мемориал погибшим в Афганистане и на Северном Кавказе. Февраль 2024 года.jpg",
+  "he": "העיר סרוב",
+  "pending": true
+ },
+ "2026-12-05|nato-east": {
+  "src": "img/2026-12-05-nato-east.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Ad Meskens",
+  "title": "Brussels NATO Headquarters.jpg",
+  "he": "מטה נאט״ו בבריסל",
+  "pending": true
+ },
+ "2026-12-05|israel-india": {
+  "src": "img/2026-12-05-israel-india.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thirty-sixth_government_of_Israel,_June_2021_(AVO_5997).jpg",
+  "license": "CC BY-SA 3.0",
+  "credit": "Avi Ohayon",
+  "title": "Thirty-sixth government of Israel, June 2021 (AVO 5997).jpg",
+  "he": "משרד הכלכלה בירושלים",
+  "pending": true
+ },
+ "2026-12-05|imo-carbon": {
+  "src": "img/2026-12-05-imo-carbon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Headquarters_of_International_Maritime_Organization,_London_SE1_-_geograph.org.uk_-_2063392.jpg",
+  "license": "CC BY-SA 2.0",
+  "credit": "Christine Matthews",
+  "title": "Headquarters of International Maritime Organization, London SE1 - geograph.org.uk - 2063392.jpg",
+  "he": "מטה ארגון הימאות הבינלאומי בלונדון",
+  "pending": true
+ },
+ "2026-12-05|indonesia": {
+  "src": "img/2026-12-05-indonesia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mountain_Pass_Rare_Earth_Mine,_Mountain_Pass,_California_(15470415247).jpg",
+  "license": "CC BY-SA 2.0",
+  "credit": "Ken Lund from Reno, Nevada, USA",
+  "title": "Mountain Pass Rare Earth Mine, Mountain Pass, California (15470415247).jpg",
+  "he": "עפרת יסודות אדמה נדירים",
+  "pending": true
+ },
+ "2026-12-05|north-korea": {
+  "src": "img/2026-12-05-north-korea.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Presiden_Indonesia_Prabowo_Subianto,_Presiden_Rusia_Vladimir_Putin,_Presiden_Tiongkok_Xi_Jinping,_Pemimpin_Tertinggi_Korea_Utara_Kim_Jong-un,_dan_Presiden_Kazakstan_Kassym-Jomart_Tokayev_(2025).jpg",
+  "license": "Public domain",
+  "credit": "Biro Pers, Media dan Informasi Sekretariat Presiden - Kementerian Sekretariat Ne",
+  "title": "Presiden Indonesia Prabowo Subianto, Presiden Rusia Vladimir Putin, Presiden Tiongkok Xi Jinping, Pemimpin Tertinggi Korea Utara Kim Jong-un, dan Presiden Kazakstan Kassym-Jomart Tokayev (2025).jpg",
+  "he": "קים ג׳ונג און ושי ג׳ינפינג",
+  "pending": true
+ },
+ "2026-12-05|venezuela": {
+  "src": "img/2026-12-05-venezuela.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edmundo_Gonz%C3%A1lez_Urrutia_2024.jpg",
+  "license": "Public domain",
+  "credit": "Adriana Núñez Rabascall (VOA)",
+  "title": "Edmundo González Urrutia 2024.jpg",
+  "he": "אדמונדו גונזלס אורוטיה",
+  "pending": true
  }
 }
