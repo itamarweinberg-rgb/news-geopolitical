@@ -157,6 +157,11 @@ a{color:var(--sea)}
 /* The banner is much wider than any photo, so show the whole photo (never cropped) over a blurred copy of itself. */
 .photo img.bg{position:absolute;inset:0;filter:blur(22px) brightness(.75);transform:scale(1.15)}
 .photo img.main{position:relative;object-fit:contain}
+.photo img.main{cursor:zoom-in}
+.zoom{position:fixed;inset:0;z-index:100;background:rgba(6,10,12,.97);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px;cursor:zoom-out}
+.zoom img{max-width:100%;max-height:82vh;object-fit:contain;border-radius:8px}
+.zoom p{margin:0;color:#E9EFEE;font-size:15px;text-align:center;max-width:70ch}
+.zoom button{position:absolute;top:calc(env(safe-area-inset-top,0px) + 10px);inset-inline-end:12px;font:inherit;font-size:28px;line-height:1;background:none;border:0;color:#fff;cursor:pointer;padding:6px 10px}
 .photo figcaption{position:absolute;inset-inline:0;bottom:0;padding:22px 16px 8px;font-size:13px;color:#E9EFEE;background:linear-gradient(transparent,rgba(8,14,17,.72))}
 .photo figcaption a{color:inherit}
 .photo figcaption b{display:block;font-weight:600;color:#fff}
@@ -560,6 +565,18 @@ function openTip(btn){
 }
 document.addEventListener("click",e=>{const t=e.target.closest(".term");if(t){e.stopPropagation();openTip(t)}else if(!e.target.closest(".tip"))closeTip()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeTip()});
+// Tapping a story photo opens it full screen; any tap, the × or Escape closes it.
+document.addEventListener("click",e=>{
+  const img=e.target.closest(".photo img.main");if(!img)return;
+  e.preventDefault();e.stopPropagation();
+  const cap=img.closest("figure").querySelector("figcaption b");
+  const z=document.createElement("div");z.className="zoom";z.setAttribute("role","dialog");z.setAttribute("aria-modal","true");
+  z.innerHTML=`<button type="button" aria-label="סגירה">×</button><img src="${img.getAttribute("src")}" alt="">${cap?`<p>${esc(cap.textContent)}</p>`:""}`;
+  const close=()=>{z.remove();document.removeEventListener("keydown",onKey)};
+  const onKey=ev=>{if(ev.key==="Escape")close()};
+  z.addEventListener("click",close);document.addEventListener("keydown",onKey);
+  document.body.appendChild(z);z.querySelector("button").focus();
+},true);
 window.addEventListener("resize",closeTip);
 
 function story(s,i,prevDays,next,tagged,toMore){
