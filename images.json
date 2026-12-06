@@ -4013,8 +4013,7 @@
   "license": "Public domain",
   "credit": "Master Sgt. Benjamin Bloker",
   "title": "A USAF F-16 pilot breaking right on final approach over northern Las Vegas.jpg",
-  "he": "מטוס F-16 בטיסה",
-  "pending": true
+  "he": "מטוס F-16 בטיסה"
  },
  "2026-12-06|nvidia-board": {
   "src": "img/2026-12-06-nvidia-board.jpg",
@@ -4022,8 +4021,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "Coolcaesar",
   "title": "NVIDIA Headquarters.jpg",
-  "he": "מטה אנבידיה בסנטה קלרה",
-  "pending": true
+  "he": "מטה אנבידיה בסנטה קלרה"
  },
  "2026-12-06|ratehikes": {
   "src": "img/2026-12-06-ratehikes.jpg",
@@ -4031,53 +4029,7 @@
   "license": "Public domain",
   "credit": "Federalreserve",
   "title": "Eccles Building (26088200676).jpg",
-  "he": "בניין הפדרל ריזרב בוושינגטון",
-  "pending": true
- },
- "2026-12-06|gulf": {
-  "src": "img/2026-12-06-gulf.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Ras_Laffan_satellite_imagery_in_2006.jpg",
-  "license": "Public domain",
-  "credit": "NASA",
-  "title": "Ras Laffan satellite imagery in 2006.jpg",
-  "he": "קריית התעשייה ראס לפאן בקטאר",
-  "pending": true
- },
- "2026-12-06|pakistan": {
-  "src": "img/2026-12-06-pakistan.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Saindak_chemical_Lake.jpg",
-  "license": "CC BY-SA 4.0",
-  "credit": "Faiqah A Jabbar",
-  "title": "Saindak chemical Lake.jpg",
-  "he": "מחוז צ׳אגאי בבלוצ׳יסטן",
-  "pending": true
- },
- "2026-12-06|ukraine": {
-  "src": "img/2026-12-06-ukraine.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Kaja_Kallas_and_Bongbong_Marcos.jpg",
-  "license": "Public domain",
-  "credit": "Presidential Communications Office",
-  "title": "Kaja Kallas and Bongbong Marcos.jpg",
-  "he": "ראש מדיניות החוץ של האיחוד האירופי קאיה קאלאס",
-  "pending": true
- },
- "2026-12-06|africa-recruits": {
-  "src": "img/2026-12-06-africa-recruits.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_(49544839282).jpg",
-  "license": "CC BY 2.0",
-  "credit": "Secretaría de Cultura Ciudad de México from México",
-  "title": "Claudia Sheinbaum (49544839282).jpg",
-  "he": "נשיאת מקסיקו קלאודיה שיינבאום",
-  "pending": true
- },
- "2026-12-06|yemen": {
-  "src": "img/2026-12-06-yemen.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Patriot_missiles_being_launched_to_intercept_an_Iraqi_Scud_missile.jpg",
-  "license": "CC BY-SA 3.0",
-  "credit": "https://www.flickr.com/people/69061470@N05",
-  "title": "Flickr - Government Press Office (GPO) - Patriot missiles being launched to intercept an Iraqi Scud missile.jpg",
-  "he": "משגר טילי פטריוט ליירוט",
-  "pending": true
+  "he": "בניין הפדרל ריזרב בוושינגטון"
  },
  "2026-12-06|belgium": {
   "src": "img/2026-12-06-belgium.jpg",
@@ -4085,8 +4037,7 @@
   "license": "CC BY 4.0",
   "credit": "Dati Bendo",
   "title": "Visit of Bart De Wever, Belgian Prime Minister, to the European Commission.jpg",
-  "he": "ראש ממשלת בלגיה בארט דה וֶבר",
-  "pending": true
+  "he": "ראש ממשלת בלגיה בארט דה וֶבר עם נשיאת הנציבות האירופית אורסולה פון דר ליין"
  },
  "2026-12-06|eu-space": {
   "src": "img/2026-12-06-eu-space.jpg",
@@ -4094,8 +4045,7 @@
   "license": "CC0",
   "credit": "SpaceX Photos",
   "title": "Falcon 9 first stage at LZ-1(two).jpg",
-  "he": "שיגור טיל פלקון 9",
-  "pending": true
+  "he": "השלב הראשון של טיל פלקון 9 של ספייס אקס אחרי נחיתה"
  },
  "2026-12-06|gambia": {
   "src": "img/2026-12-06-gambia.jpg",
@@ -4103,7 +4053,9 @@
   "license": "CC BY-SA 4.0",
   "credit": "Chrisroberts-192",
   "title": "52nd Independence Anniversary Celebrations and Inauguration of His Excellency Mr. Adama Barrow President of the Republic of The Gambia Saturday 18th February 2017.jpg",
-  "he": "נשיא גמביה אדמה בארו",
-  "pending": true
+  "he": "נשיא גמביה אדמה בארו בטקס השבעתו, 2017"
+ },
+ "2026-12-06|yemen": {
+  "none": true
  }
 }
