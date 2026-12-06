@@ -4057,5 +4057,41 @@
  },
  "2026-12-06|yemen": {
   "none": true
+ },
+ "2026-12-06|gulf": {
+  "src": "img/2026-12-06-gulf.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ras_Laffan_LNG_terminal_in_2012.jpg",
+  "license": "CC BY 2.0",
+  "credit": "Matthew Smith @ Flickr",
+  "title": "Ras Laffan LNG terminal in 2012.jpg",
+  "he": "קריית התעשייה ראס לפאן בקטאר",
+  "pending": true
+ },
+ "2026-12-06|pakistan": {
+  "src": "img/2026-12-06-pakistan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Camp_in_October_2013_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "credit": "Najamuddin Shahwani",
+  "title": "Camp in October 2013 - panoramio.jpg",
+  "he": "מחוז צ׳אגאי בבלוצ׳יסטן",
+  "pending": true
+ },
+ "2026-12-06|ukraine": {
+  "src": "img/2026-12-06-ukraine.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Josep_Borrell_Fontelles_and_Kaja_Kallas_in_Estonia_-_2024_-_P064234-19665.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Aron Urb / European Union",
+  "title": "Josep Borrell Fontelles and Kaja Kallas in Estonia - 2024 - P064234-19665.jpg",
+  "he": "ראש מדיניות החוץ של האיחוד האירופי קאיה קאלאס",
+  "pending": true
+ },
+ "2026-12-06|africa-recruits": {
+  "src": "img/2026-12-06-africa-recruits.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_(PVEM),_elecciones_2024_GTO.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Juan Carlos Fonseca Mata",
+  "title": "Claudia Sheinbaum (PVEM), elecciones 2024 GTO.jpg",
+  "he": "נשיאת מקסיקו קלאודיה שיינבאום",
+  "pending": true
  }
 }
