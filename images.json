@@ -4074,5 +4074,95 @@
  },
  "2026-12-06|africa-recruits": {
   "none": true
+ },
+ "2026-12-07|hormuz": {
+  "src": "img/2026-12-07-hormuz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "ITookSomePhotos",
+  "title": "Solomon Sea (oil tanker), in the Solent, England.jpg",
+  "he": "מכלית נפט בים",
+  "pending": true
+ },
+ "2026-12-07|ratehikes": {
+  "src": "img/2026-12-07-ratehikes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
+  "license": "Public domain",
+  "credit": "Federalreserve",
+  "title": "Eccles Building (26088200676).jpg",
+  "he": "בניין הפדרל ריזרב בוושינגטון",
+  "pending": true
+ },
+ "2026-12-07|lebanon": {
+  "src": "img/2026-12-07-lebanon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sven_Mikser_and_Nabih_Berri_3.jpg",
+  "license": "CC BY 2.0",
+  "credit": "Estonian Foreign Ministry",
+  "title": "Sven Mikser and Nabih Berri 3.jpg",
+  "he": "יו״ר הפרלמנט הלבנוני נביה ברי",
+  "pending": true
+ },
+ "2026-12-07|us-overnight": {
+  "src": "img/2026-12-07-us-overnight.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg",
+  "license": "CC BY 2.0",
+  "credit": "ajay_suresh",
+  "title": "Nasdaq MarketSite (51494550508).jpg",
+  "he": "בניין נאסד״ק בטיימס סקוור",
+  "pending": true
+ },
+ "2026-12-07|caucasus": {
+  "src": "img/2026-12-07-caucasus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Nikol_Pashinyan_(2018-05-14)_02.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Пресс-служба Президента Российской Федерации",
+  "title": "Vladimir Putin and Nikol Pashinyan (2018-05-14) 02.jpg",
+  "he": "פשיניאן ופוטין בפגישה",
+  "pending": true
+ },
+ "2026-12-07|hungary": {
+  "src": "img/2026-12-07-hungary.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Magyar_P%C3%A9ter_2024._%C3%A1prilis-%C3%A1n.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "B. Molnár Béla",
+  "title": "Magyar Péter 2024. április-án.jpg",
+  "he": "ראש ממשלת הונגריה פטר מאגיאר",
+  "pending": true
+ },
+ "2026-12-07|horn": {
+  "src": "img/2026-12-07-horn.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ANT%C3%93NIO_GUTERRES_RECIBE_EL_%22PREMIO_EUROPEO_CARLOS_V%22.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Jorge Armestar",
+  "title": "ANTÓNIO GUTERRES RECIBE EL \"PREMIO EUROPEO CARLOS V\".jpg",
+  "he": "מזכ״ל האו״ם אנטוניו גוטרש",
+  "pending": true
+ },
+ "2026-12-07|kioxia": {
+  "src": "img/2026-12-07-kioxia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kioxia_SDHC32GB.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Mr.ちゅらさん",
+  "title": "Kioxia SDHC32GB.jpg",
+  "he": "מטה חברת קיוקסיה",
+  "pending": true
+ },
+ "2026-12-07|us-cyber": {
+  "src": "img/2026-12-07-us-cyber.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg",
+  "license": "CC BY 2.0",
+  "credit": "ajay_suresh",
+  "title": "FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg",
+  "he": "מטה ה-FBI בוושינגטון",
+  "pending": true
+ },
+ "2026-12-07|gambia": {
+  "src": "img/2026-12-07-gambia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:52nd_Independence_Anniversary_Celebrations_and_Inauguration_of_His_Excellency_Mr._Adama_Barrow_President_of_the_Republic_of_The_Gambia_Saturday_18th_February_2017.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Chrisroberts-192",
+  "title": "52nd Independence Anniversary Celebrations and Inauguration of His Excellency Mr. Adama Barrow President of the Republic of The Gambia Saturday 18th February 2017.jpg",
+  "he": "נשיא גמביה אדמה בארו",
+  "pending": true
  }
 }
