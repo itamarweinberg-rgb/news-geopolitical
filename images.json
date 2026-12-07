@@ -4081,8 +4081,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "ITookSomePhotos",
   "title": "Solomon Sea (oil tanker), in the Solent, England.jpg",
-  "he": "מכלית נפט בים",
-  "pending": true
+  "he": "מכלית נפט בים"
  },
  "2026-12-07|ratehikes": {
   "src": "img/2026-12-07-ratehikes.jpg",
@@ -4090,8 +4089,7 @@
   "license": "Public domain",
   "credit": "Federalreserve",
   "title": "Eccles Building (26088200676).jpg",
-  "he": "בניין הפדרל ריזרב בוושינגטון",
-  "pending": true
+  "he": "בניין הפדרל ריזרב בוושינגטון"
  },
  "2026-12-07|lebanon": {
   "src": "img/2026-12-07-lebanon.jpg",
@@ -4099,8 +4097,7 @@
   "license": "CC BY 2.0",
   "credit": "Estonian Foreign Ministry",
   "title": "Sven Mikser and Nabih Berri 3.jpg",
-  "he": "יו״ר הפרלמנט הלבנוני נביה ברי",
-  "pending": true
+  "he": "יו״ר הפרלמנט הלבנוני נביה ברי"
  },
  "2026-12-07|us-overnight": {
   "src": "img/2026-12-07-us-overnight.jpg",
@@ -4108,8 +4105,7 @@
   "license": "CC BY 2.0",
   "credit": "ajay_suresh",
   "title": "Nasdaq MarketSite (51494550508).jpg",
-  "he": "בניין נאסד״ק בטיימס סקוור",
-  "pending": true
+  "he": "בניין נאסד״ק בטיימס סקוור"
  },
  "2026-12-07|caucasus": {
   "src": "img/2026-12-07-caucasus.jpg",
@@ -4117,8 +4113,7 @@
   "license": "CC BY 4.0",
   "credit": "Пресс-служба Президента Российской Федерации",
   "title": "Vladimir Putin and Nikol Pashinyan (2018-05-14) 02.jpg",
-  "he": "פשיניאן ופוטין בפגישה",
-  "pending": true
+  "he": "פשיניאן ופוטין בפגישה"
  },
  "2026-12-07|hungary": {
   "src": "img/2026-12-07-hungary.jpg",
@@ -4126,8 +4121,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "B. Molnár Béla",
   "title": "Magyar Péter 2024. április-án.jpg",
-  "he": "ראש ממשלת הונגריה פטר מאגיאר",
-  "pending": true
+  "he": "ראש ממשלת הונגריה פטר מאגיאר"
  },
  "2026-12-07|horn": {
   "src": "img/2026-12-07-horn.jpg",
@@ -4135,8 +4129,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "Jorge Armestar",
   "title": "ANTÓNIO GUTERRES RECIBE EL \"PREMIO EUROPEO CARLOS V\".jpg",
-  "he": "מזכ״ל האו״ם אנטוניו גוטרש",
-  "pending": true
+  "he": "מזכ״ל האו״ם אנטוניו גוטרש"
  },
  "2026-12-07|us-cyber": {
   "src": "img/2026-12-07-us-cyber.jpg",
@@ -4144,8 +4137,7 @@
   "license": "CC BY 2.0",
   "credit": "ajay_suresh",
   "title": "FBI Headquarters - J. Edgar Hoover Building (53840035941).jpg",
-  "he": "מטה ה-FBI בוושינגטון",
-  "pending": true
+  "he": "מטה ה-FBI בוושינגטון"
  },
  "2026-12-07|gambia": {
   "src": "img/2026-12-07-gambia.jpg",
@@ -4153,8 +4145,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "Chrisroberts-192",
   "title": "52nd Independence Anniversary Celebrations and Inauguration of His Excellency Mr. Adama Barrow President of the Republic of The Gambia Saturday 18th February 2017.jpg",
-  "he": "נשיא גמביה אדמה בארו",
-  "pending": true
+  "he": "נשיא גמביה אדמה בארו"
  },
  "2026-12-07|colombia": {
   "src": "img/2026-12-07-colombia.jpg",
@@ -4162,16 +4153,9 @@
   "license": "CC BY-SA 4.0",
   "credit": "KarlitoX",
   "title": "Base represa. Prado, Colombia. 20140817.JPG",
-  "he": "תחנת כוח הידרואלקטרית בקולומביה",
-  "pending": true
+  "he": "תחנת כוח הידרואלקטרית בפראדו, קולומביה"
  },
  "2026-12-07|kioxia": {
-  "src": "img/2026-12-07-kioxia.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:NAND_plan.jpg",
-  "license": "CC BY-SA 4.0",
-  "credit": "2x910",
-  "title": "NAND plan.jpg",
-  "he": "שבב זיכרון הבזק",
-  "pending": true
+  "none": true
  }
 }
