@@ -4164,8 +4164,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "ITookSomePhotos",
   "title": "Solomon Sea (oil tanker), in the Solent, England.jpg",
-  "he": "מכלית נפט בים",
-  "pending": true
+  "he": "מכלית נפט בים"
  },
  "2026-12-08|ratehikes": {
   "src": "img/2026-12-08-ratehikes.jpg",
@@ -4173,8 +4172,7 @@
   "license": "Public domain",
   "credit": "Federalreserve",
   "title": "Eccles Building (26088200676).jpg",
-  "he": "בניין הפדרל ריזרב בוושינגטון",
-  "pending": true
+  "he": "בניין הפדרל ריזרב בוושינגטון"
  },
  "2026-12-08|nato-east": {
   "src": "img/2026-12-08-nato-east.jpg",
@@ -4182,8 +4180,7 @@
   "license": "CC BY 3.0 pl",
   "credit": "Chancellery of the Prime Minister of Poland",
   "title": "Donald Tusk met with NATO SG Mark Rutte in Warsaw (2024) 5.jpg",
-  "he": "מזכ״ל נאט״ו מארק רוטה",
-  "pending": true
+  "he": "מזכ״ל נאט״ו מארק רוטה וראש ממשלת פולין דונלד טוסק"
  },
  "2026-12-08|nvidia-board": {
   "src": "img/2026-12-08-nvidia-board.jpg",
@@ -4191,17 +4188,10 @@
   "license": "CC BY-SA 4.0",
   "credit": "Coolcaesar",
   "title": "NVIDIA Headquarters.jpg",
-  "he": "מטה אנבידיה בסנטה קלרה",
-  "pending": true
+  "he": "מטה אנבידיה בסנטה קלרה"
  },
  "2026-12-08|yemen": {
-  "src": "img/2026-12-08-yemen.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline_showing_the_King_Abdullah_Financial_District_(KAFD)_and_the_famous_Kingdom_Tower_.jpg",
-  "license": "CC BY-SA 4.0",
-  "credit": "B.alotaby",
-  "title": "Riyadh Skyline showing the King Abdullah Financial District (KAFD) and the famous Kingdom Tower .jpg",
-  "he": "רובע הפיננסים המלך עבדאללה בריאד",
-  "pending": true
+  "none": true
  },
  "2026-12-08|sabotage": {
   "src": "img/2026-12-08-sabotage.jpg",
@@ -4209,17 +4199,10 @@
   "license": "CC BY 4.0",
   "credit": "Presidential Office of Ukraine",
   "title": "President Volodymyr Zelensky and Olena Zelenska on an official visit to the United Kingdom meets with Prince William and Kate Middleton on 7 October 2020.jpg",
-  "he": "זלנסקי בביקור בלונדון",
-  "pending": true
+  "he": "זלנסקי ורעייתו עם הנסיך ויליאם וקייט בלונדון, 2020"
  },
  "2026-12-08|sudan": {
-  "src": "img/2026-12-08-sudan.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Besuch_Botschafter_Arabische_Republik_%C3%84gypten_im_Rathaus_K%C3%B6ln-6658.jpg",
-  "license": "CC BY-SA 4.0",
-  "credit": "Raimond Spekking",
-  "title": "Besuch Botschafter Arabische Republik Ägypten im Rathaus Köln-6658.jpg",
-  "he": "שר החוץ המצרי בדר עבד אל-עאטי",
-  "pending": true
+  "none": true
  },
  "2026-12-08|lebanon": {
   "src": "img/2026-12-08-lebanon.jpg",
@@ -4227,8 +4210,7 @@
   "license": "CC BY 2.0",
   "credit": "abdallahh from Montréal, Canada",
   "title": "Airbus A320 of Middle East Airlines at Beirut Rafic Hariri International Airport.jpg",
-  "he": "נמל התעופה רפיק חרירי בביירות",
-  "pending": true
+  "he": "נמל התעופה רפיק חרירי בביירות"
  },
  "2026-12-08|thailand": {
   "src": "img/2026-12-08-thailand.jpg",
@@ -4236,8 +4218,7 @@
   "license": "Public domain",
   "credit": "President Bongbong Marcos / Presidential Communications Office",
   "title": "Anutin Charnvirakul and Thananon Niramit in the Philippines in 2026.jpg",
-  "he": "ראש ממשלת תאילנד אנוטין צ׳רנווירקול",
-  "pending": true
+  "he": "ראש ממשלת תאילנד אנוטין צ׳רנווירקול"
  },
  "2026-12-08|shekel": {
   "src": "img/2026-12-08-shekel.jpg",
@@ -4245,7 +4226,6 @@
   "license": "CC BY-SA 4.0",
   "credit": "אורי פרקש",
   "title": "Bank of Israel.jpg",
-  "he": "בניין בנק ישראל בירושלים",
-  "pending": true
+  "he": "בניין בנק ישראל בירושלים"
  }
 }
