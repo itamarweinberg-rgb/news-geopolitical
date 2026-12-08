@@ -4157,5 +4157,95 @@
  },
  "2026-12-07|kioxia": {
   "none": true
+ },
+ "2026-12-08|hormuz": {
+  "src": "img/2026-12-08-hormuz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "ITookSomePhotos",
+  "title": "Solomon Sea (oil tanker), in the Solent, England.jpg",
+  "he": "מכלית נפט בים",
+  "pending": true
+ },
+ "2026-12-08|ratehikes": {
+  "src": "img/2026-12-08-ratehikes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
+  "license": "Public domain",
+  "credit": "Federalreserve",
+  "title": "Eccles Building (26088200676).jpg",
+  "he": "בניין הפדרל ריזרב בוושינגטון",
+  "pending": true
+ },
+ "2026-12-08|nato-east": {
+  "src": "img/2026-12-08-nato-east.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Donald_Tusk_met_with_NATO_SG_Mark_Rutte_in_Warsaw_(2024)_5.jpg",
+  "license": "CC BY 3.0 pl",
+  "credit": "Chancellery of the Prime Minister of Poland",
+  "title": "Donald Tusk met with NATO SG Mark Rutte in Warsaw (2024) 5.jpg",
+  "he": "מזכ״ל נאט״ו מארק רוטה",
+  "pending": true
+ },
+ "2026-12-08|nvidia-board": {
+  "src": "img/2026-12-08-nvidia-board.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Coolcaesar",
+  "title": "NVIDIA Headquarters.jpg",
+  "he": "מטה אנבידיה בסנטה קלרה",
+  "pending": true
+ },
+ "2026-12-08|yemen": {
+  "src": "img/2026-12-08-yemen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline_showing_the_King_Abdullah_Financial_District_(KAFD)_and_the_famous_Kingdom_Tower_.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "B.alotaby",
+  "title": "Riyadh Skyline showing the King Abdullah Financial District (KAFD) and the famous Kingdom Tower .jpg",
+  "he": "רובע הפיננסים המלך עבדאללה בריאד",
+  "pending": true
+ },
+ "2026-12-08|sabotage": {
+  "src": "img/2026-12-08-sabotage.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:President_Volodymyr_Zelensky_and_Olena_Zelenska_on_an_official_visit_to_the_United_Kingdom_meets_with_Prince_William_and_Kate_Middleton_on_7_October_2020.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Presidential Office of Ukraine",
+  "title": "President Volodymyr Zelensky and Olena Zelenska on an official visit to the United Kingdom meets with Prince William and Kate Middleton on 7 October 2020.jpg",
+  "he": "זלנסקי בביקור בלונדון",
+  "pending": true
+ },
+ "2026-12-08|sudan": {
+  "src": "img/2026-12-08-sudan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Besuch_Botschafter_Arabische_Republik_%C3%84gypten_im_Rathaus_K%C3%B6ln-6658.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Raimond Spekking",
+  "title": "Besuch Botschafter Arabische Republik Ägypten im Rathaus Köln-6658.jpg",
+  "he": "שר החוץ המצרי בדר עבד אל-עאטי",
+  "pending": true
+ },
+ "2026-12-08|lebanon": {
+  "src": "img/2026-12-08-lebanon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Airbus_A320_of_Middle_East_Airlines_at_Beirut_Rafic_Hariri_International_Airport.jpg",
+  "license": "CC BY 2.0",
+  "credit": "abdallahh from Montréal, Canada",
+  "title": "Airbus A320 of Middle East Airlines at Beirut Rafic Hariri International Airport.jpg",
+  "he": "נמל התעופה רפיק חרירי בביירות",
+  "pending": true
+ },
+ "2026-12-08|thailand": {
+  "src": "img/2026-12-08-thailand.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Anutin_Charnvirakul_and_Thananon_Niramit_in_the_Philippines_in_2026.jpg",
+  "license": "Public domain",
+  "credit": "President Bongbong Marcos / Presidential Communications Office",
+  "title": "Anutin Charnvirakul and Thananon Niramit in the Philippines in 2026.jpg",
+  "he": "ראש ממשלת תאילנד אנוטין צ׳רנווירקול",
+  "pending": true
+ },
+ "2026-12-08|shekel": {
+  "src": "img/2026-12-08-shekel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Israel.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "אורי פרקש",
+  "title": "Bank of Israel.jpg",
+  "he": "בניין בנק ישראל בירושלים",
+  "pending": true
  }
 }
