@@ -4234,8 +4234,7 @@
   "license": "Public domain",
   "credit": "Federalreserve",
   "title": "Eccles Building (26088200676).jpg",
-  "he": "בניין הפדרל ריזרב בוושינגטון",
-  "pending": true
+  "he": "בניין הפדרל ריזרב בוושינגטון"
  },
  "2026-12-09|china-trade": {
   "src": "img/2026-12-09-china-trade.jpg",
@@ -4243,8 +4242,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "Niels Johannes",
   "title": "SCL Thun (IMO 9314351) Shanghai 2006.jpg",
-  "he": "אוניית מכולות בנמל שנגחאי",
-  "pending": true
+  "he": "אוניית מכולות בנמל שנגחאי"
  },
  "2026-12-09|hormuz": {
   "src": "img/2026-12-09-hormuz.jpg",
@@ -4252,8 +4250,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "ITookSomePhotos",
   "title": "Solomon Sea (oil tanker), in the Solent, England.jpg",
-  "he": "מכלית נפט בים",
-  "pending": true
+  "he": "מכלית נפט בים"
  },
  "2026-12-09|sudan": {
   "src": "img/2026-12-09-sudan.jpg",
@@ -4261,8 +4258,7 @@
   "license": "CC BY 4.0",
   "credit": "Kremlin.ru",
   "title": "Chairman of the Sovereignty Council of Sudan Abdel Fattah Abdelrahman Burhan in October 2019.jpg",
-  "he": "מפקד צבא סודן עבד אל-פתאח אל-בורהאן",
-  "pending": true
+  "he": "מפקד צבא סודן עבד אל-פתאח אל-בורהאן"
  },
  "2026-12-09|japan-economy": {
   "src": "img/2026-12-09-japan-economy.jpg",
@@ -4270,8 +4266,7 @@
   "license": "CC BY-SA 2.0",
   "credit": "yt_siden",
   "title": "Bank of Japan Head Office, Tokyo - Aug 29, 2011.jpg",
-  "he": "מטה הבנק המרכזי של יפן בטוקיו",
-  "pending": true
+  "he": "מטה הבנק המרכזי של יפן בטוקיו"
  },
  "2026-12-09|kenya-health": {
   "src": "img/2026-12-09-kenya-health.jpg",
@@ -4279,26 +4274,13 @@
   "license": "CC BY 4.0",
   "credit": "Queen Asali",
   "title": "Chief Justice Martha K. Koome and Deputy Chief Justice Philomena Mwilu.jpg",
-  "he": "בתי המשפט במילימאני בניירובי",
-  "pending": true
+  "he": "נשיאת בית המשפט העליון בקניה מרתה קומה וסגניתה פילומנה מוילו"
  },
  "2026-12-09|cyber-industry": {
-  "src": "img/2026-12-09-cyber-industry.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Hangang_Railway_Bridge_and_Yeouido.jpg",
-  "license": "CC BY-SA 3.0",
-  "credit": "Ox1997cow",
-  "title": "Hangang Railway Bridge and Yeouido.jpg",
-  "he": "מגדלי התאומים של LG בסיאול",
-  "pending": true
+  "none": true
  },
  "2026-12-09|pakistan": {
-  "src": "img/2026-12-09-pakistan.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_met_with_Prime_Minister_of_Pakistan,_November_2024_03.jpg",
-  "license": "CC BY 4.0",
-  "credit": "Press Service of the President of the Republic of Azerbaijan",
-  "title": "Ilham Aliyev met with Prime Minister of Pakistan, November 2024 03.jpg",
-  "he": "שר המידע הפקיסטני עטאאללה תרר",
-  "pending": true
+  "none": true
  },
  "2026-12-09|johannesburg": {
   "src": "img/2026-12-09-johannesburg.jpg",
@@ -4306,7 +4288,6 @@
   "license": "CC BY-SA 4.0",
   "credit": "St. Gallen Symposium",
   "title": "40. St.Gallen Symposium-Herman Mashaba-HSGN 028-01990.JPG",
-  "he": "ראש עיריית יוהנסבורג הרמן משאבה",
-  "pending": true
+  "he": "ראש עיריית יוהנסבורג הרמן משאבה"
  }
 }
