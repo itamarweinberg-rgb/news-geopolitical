@@ -4227,5 +4227,86 @@
   "credit": "אורי פרקש",
   "title": "Bank of Israel.jpg",
   "he": "בניין בנק ישראל בירושלים"
+ },
+ "2026-12-09|ratehikes": {
+  "src": "img/2026-12-09-ratehikes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
+  "license": "Public domain",
+  "credit": "Federalreserve",
+  "title": "Eccles Building (26088200676).jpg",
+  "he": "בניין הפדרל ריזרב בוושינגטון",
+  "pending": true
+ },
+ "2026-12-09|china-trade": {
+  "src": "img/2026-12-09-china-trade.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SCL_Thun_(IMO_9314351)_Shanghai_2006.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Niels Johannes",
+  "title": "SCL Thun (IMO 9314351) Shanghai 2006.jpg",
+  "he": "אוניית מכולות בנמל שנגחאי",
+  "pending": true
+ },
+ "2026-12-09|hormuz": {
+  "src": "img/2026-12-09-hormuz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "ITookSomePhotos",
+  "title": "Solomon Sea (oil tanker), in the Solent, England.jpg",
+  "he": "מכלית נפט בים",
+  "pending": true
+ },
+ "2026-12-09|sudan": {
+  "src": "img/2026-12-09-sudan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chairman_of_the_Sovereignty_Council_of_Sudan_Abdel_Fattah_Abdelrahman_Burhan_in_October_2019.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Kremlin.ru",
+  "title": "Chairman of the Sovereignty Council of Sudan Abdel Fattah Abdelrahman Burhan in October 2019.jpg",
+  "he": "מפקד צבא סודן עבד אל-פתאח אל-בורהאן",
+  "pending": true
+ },
+ "2026-12-09|japan-economy": {
+  "src": "img/2026-12-09-japan-economy.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Head_Office,_Tokyo_-_Aug_29,_2011.jpg",
+  "license": "CC BY-SA 2.0",
+  "credit": "yt_siden",
+  "title": "Bank of Japan Head Office, Tokyo - Aug 29, 2011.jpg",
+  "he": "מטה הבנק המרכזי של יפן בטוקיו",
+  "pending": true
+ },
+ "2026-12-09|kenya-health": {
+  "src": "img/2026-12-09-kenya-health.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chief_Justice_Martha_K._Koome_and_Deputy_Chief_Justice_Philomena_Mwilu.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Queen Asali",
+  "title": "Chief Justice Martha K. Koome and Deputy Chief Justice Philomena Mwilu.jpg",
+  "he": "בתי המשפט במילימאני בניירובי",
+  "pending": true
+ },
+ "2026-12-09|cyber-industry": {
+  "src": "img/2026-12-09-cyber-industry.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hangang_Railway_Bridge_and_Yeouido.jpg",
+  "license": "CC BY-SA 3.0",
+  "credit": "Ox1997cow",
+  "title": "Hangang Railway Bridge and Yeouido.jpg",
+  "he": "מגדלי התאומים של LG בסיאול",
+  "pending": true
+ },
+ "2026-12-09|pakistan": {
+  "src": "img/2026-12-09-pakistan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_met_with_Prime_Minister_of_Pakistan,_November_2024_03.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Press Service of the President of the Republic of Azerbaijan",
+  "title": "Ilham Aliyev met with Prime Minister of Pakistan, November 2024 03.jpg",
+  "he": "שר המידע הפקיסטני עטאאללה תרר",
+  "pending": true
+ },
+ "2026-12-09|johannesburg": {
+  "src": "img/2026-12-09-johannesburg.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:40._St.Gallen_Symposium-Herman_Mashaba-HSGN_028-01990.JPG",
+  "license": "CC BY-SA 4.0",
+  "credit": "St. Gallen Symposium",
+  "title": "40. St.Gallen Symposium-Herman Mashaba-HSGN 028-01990.JPG",
+  "he": "ראש עיריית יוהנסבורג הרמן משאבה",
+  "pending": true
  }
 }
