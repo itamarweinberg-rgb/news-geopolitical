@@ -4292,5 +4292,104 @@
  },
  "2026-12-09|indonesia": {
   "none": true
+ },
+ "2026-12-10|ratehikes": {
+  "src": "img/2026-12-10-ratehikes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kevin_Warsh_webtake.jpg",
+  "license": "Public domain",
+  "credit": "The White House",
+  "title": "Kevin Warsh webtake.jpg",
+  "he": "קווין וורש, יו״ר הפדרל ריזרב",
+  "pending": true
+ },
+ "2026-12-10|yemen": {
+  "src": "img/2026-12-10-yemen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "B.alotaby",
+  "title": "Riyadh Skyline.jpg",
+  "he": "מגדל הממלכה בריאד",
+  "pending": true
+ },
+ "2026-12-10|israel-election": {
+  "src": "img/2026-12-10-israel-election.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Doron_Amir_and_Gadi_Eisenkot_at_the_Cyber_Negev_competition_2022-04-05.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "CyTaka company employee",
+  "title": "Doron Amir and Gadi Eisenkot at the Cyber Negev competition 2022-04-05.jpg",
+  "he": "גדי איזנקוט",
+  "pending": true
+ },
+ "2026-12-10|hormuz": {
+  "src": "img/2026-12-10-hormuz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tim_Scott_and_Scott_Bessent.jpg",
+  "license": "Public domain",
+  "credit": "Senator Tim Scott",
+  "title": "Tim Scott and Scott Bessent.jpg",
+  "he": "סקוט בסנט, שר האוצר האמריקאי",
+  "pending": true
+ },
+ "2026-12-10|chip-controls": {
+  "src": "img/2026-12-10-chip-controls.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_025.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Anders Eidesvik",
+  "title": "Jensen huang stanford 2026-04-30 025.jpg",
+  "he": "ג׳נסן הואנג, מנכ״ל אנבידיה",
+  "pending": true
+ },
+ "2026-12-10|eu-china-supply": {
+  "src": "img/2026-12-10-eu-china-supply.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:K%C4%99stutis_Budrys_%26_Maro%C5%A1_%C5%A0ef%C4%8Dovi%C4%8D_-_2024.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Xavier Lejeune",
+  "title": "Kęstutis Budrys & Maroš Šefčovič - 2024.jpg",
+  "he": "מארוש שפצ׳וביץ׳, נציב הסחר האירופי",
+  "pending": true
+ },
+ "2026-12-10|russia-fuel": {
+  "src": "img/2026-12-10-russia-fuel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alexander_Novak_with_Vladimir_Delba_2026.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Russian Government",
+  "title": "Alexander Novak with Vladimir Delba 2026.jpg",
+  "he": "אלכסנדר נובאק, סגן ראש ממשלת רוסיה",
+  "pending": true
+ },
+ "2026-12-10|ebola": {
+  "src": "img/2026-12-10-ebola.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mark_Green_and_Tedros_Adhanom_Ghebreyesus_at_MSC_2020.jpg",
+  "license": "Public domain",
+  "credit": "Office of USAID Mark Green",
+  "title": "Mark Green and Tedros Adhanom Ghebreyesus at MSC 2020.jpg",
+  "he": "טדרוס אדהנום גברייסוס, ראש ארגון הבריאות העולמי",
+  "pending": true
+ },
+ "2026-12-10|us-shutdown": {
+  "src": "img/2026-12-10-us-shutdown.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Thune_(53301592283).jpg",
+  "license": "CC BY-SA 2.0",
+  "credit": "Gage Skidmore from Surprise, AZ, United States of America",
+  "title": "John Thune (53301592283).jpg",
+  "he": "ג׳ון ת׳ון, מנהיג הרוב בסנאט",
+  "pending": true
+ },
+ "2026-12-10|france-debt": {
+  "src": "img/2026-12-10-france-debt.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Annie_Genevard,_Christophe_Hansen_%26_S%C3%A9bastien_Lecornu_-_2025.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Thomas Padilla / European Union, 2025 / EC - Audiovisual Service",
+  "title": "Annie Genevard, Christophe Hansen & Sébastien Lecornu - 2025.jpg",
+  "he": "סבסטיאן לקורנו, ראש ממשלת צרפת",
+  "pending": true
+ },
+ "2026-12-10|sudan": {
+  "src": "img/2026-12-10-sudan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber_wallpaper.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Jdforrester",
+  "title": "United Nations Headquarters - Security Council chamber wallpaper.jpg",
+  "he": "אולם מועצת הביטחון של האו״ם",
+  "pending": true
  }
 }
