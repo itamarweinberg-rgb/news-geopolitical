@@ -363,10 +363,10 @@ let DATA,MK,WORLD,COUNTRIES,IMG={},idx=0;
 const app=document.getElementById("app");
 
 Promise.all([
-  fetch("briefings.json").then(r=>r.json()),
-  fetch("markets.json").then(r=>r.json()).catch(()=>null),
+  fetch("briefings.json",{cache:"no-cache"}).then(r=>r.json()),
+  fetch("markets.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>null),
   fetch("world.json").then(r=>r.json()).catch(()=>null),
-  fetch("images.json").then(r=>r.json()).catch(()=>({}))
+  fetch("images.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>({}))
 ]).then(([b,m,w,im])=>{
   DATA=b;MK=m;WORLD=w;IMG=im||{};
   DATA.briefings.sort((a,b)=>a.date<b.date?1:-1);
