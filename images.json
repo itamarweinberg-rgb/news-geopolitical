@@ -4461,8 +4461,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "ITookSomePhotos",
   "title": "Solomon Sea (oil tanker), in the Solent, England.jpg",
-  "he": "מכלית נפט בים",
-  "pending": true
+  "he": "מכלית נפט בים"
  },
  "2026-12-12|colombia": {
   "src": "img/2026-12-12-colombia.jpg",
@@ -4470,7 +4469,9 @@
   "license": "CC BY 3.0",
   "credit": "Ministerio TIC Colombia",
   "title": "Gustavo Petro with Sandra Urrutia.jpg",
-  "he": "נשיא קולומביה גוסטבו פטרו",
-  "pending": true
+  "he": "נשיא קולומביה גוסטבו פטרו (משמאל) בטקס השבעת שרה"
+ },
+ "2026-12-12|sa-us": {
+  "none": true
  }
 }
