@@ -4480,17 +4480,10 @@
   "license": "Public domain",
   "credit": "Office of U.S. President",
   "title": "President Donald Trump and First Lady Melania Trump welcome Xi Jinping and Peng Liyuan to Mar-a-Lago.jpg",
-  "he": "טראמפ ושי ג׳ינפינג בפגישה",
-  "pending": true
+  "he": "טראמפ ושי ג׳ינפינג בפגישה"
  },
  "2026-12-13|iran": {
-  "src": "img/2026-12-13-iran.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Tim_Scott_and_Scott_Bessent.jpg",
-  "license": "Public domain",
-  "credit": "Senator Tim Scott",
-  "title": "Tim Scott and Scott Bessent.jpg",
-  "he": "שר האוצר האמריקאי סקוט בסנט",
-  "pending": true
+  "none": true
  },
  "2026-12-13|ukraine": {
   "src": "img/2026-12-13-ukraine.jpg",
@@ -4498,8 +4491,7 @@
   "license": "Public domain",
   "credit": "The White House",
   "title": "President Trump and Ukrainian President Zelenskyy Clash During Meeting in Oval Office, Feb. 28, 2025.jpg",
-  "he": "זלנסקי וטראמפ בפגישה",
-  "pending": true
+  "he": "זלנסקי וטראמפ בבית הלבן, 2025"
  },
  "2026-12-13|yemen": {
   "src": "img/2026-12-13-yemen.jpg",
@@ -4507,8 +4499,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "وكالة الأنباء السعودية (Saudi Press Agency)",
   "title": "الصورة الرسمية للأمير محمد بن سلمان بن عبدالعزيز آل سعود.jpg",
-  "he": "יורש העצר הסעודי מוחמד בן סלמאן",
-  "pending": true
+  "he": "יורש העצר הסעודי מוחמד בן סלמאן"
  },
  "2026-12-13|japan": {
   "src": "img/2026-12-13-japan.jpg",
@@ -4516,8 +4507,7 @@
   "license": "CC BY-SA 2.0",
   "credit": "yt_siden",
   "title": "Bank of Japan Head Office, Tokyo - Aug 29, 2011.jpg",
-  "he": "בניין הבנק המרכזי של יפן בטוקיו",
-  "pending": true
+  "he": "בניין הבנק המרכזי של יפן בטוקיו"
  },
  "2026-12-13|vietnam": {
   "src": "img/2026-12-13-vietnam.jpg",
@@ -4525,17 +4515,10 @@
   "license": "CC BY 4.0",
   "credit": "Minh Hoang / European Communities, 2024 / EC - Audiovisual Service",
   "title": "Josep Borrell with Tô Lâm in Hanoi - 2024 (P064238-935063).jpg",
-  "he": "נשיא וייטנאם טו לאם",
-  "pending": true
+  "he": "מנהיג וייטנאם טו לאם (מימין) בהאנוי"
  },
  "2026-12-13|ai-selloff": {
-  "src": "img/2026-12-13-ai-selloff.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Broadcom_Headquarters_San_Jose.jpg",
-  "license": "CC BY-SA 4.0",
-  "credit": "Coolcaesar",
-  "title": "Broadcom Headquarters San Jose.jpg",
-  "he": "מטה ברודקום בקליפורניה",
-  "pending": true
+  "none": true
  },
  "2026-12-13|drc": {
   "src": "img/2026-12-13-drc.jpg",
@@ -4543,8 +4526,7 @@
   "license": "CC BY-SA 2.0",
   "credit": "MONUSCO Photos",
   "title": "HE Mr Joseph Kabila Kabange, President of DRC in a handshake with a member of the delegation of the UN Secretary General. (24902782829).jpg",
-  "he": "נשיא קונגו לשעבר ג׳וזף קבילה",
-  "pending": true
+  "he": "נשיא קונגו לשעבר ג׳וזף קבילה"
  },
  "2026-12-13|france-debt": {
   "src": "img/2026-12-13-france-debt.jpg",
@@ -4552,25 +4534,12 @@
   "license": "CC BY 4.0",
   "credit": "Thomas Padilla / European Union, 2025 / EC - Audiovisual Service",
   "title": "Annie Genevard, Christophe Hansen & Sébastien Lecornu - 2025.jpg",
-  "he": "ראש ממשלת צרפת סבסטיאן לקורנו",
-  "pending": true
+  "he": "ראש ממשלת צרפת סבסטיאן לקורנו"
  },
  "2026-12-13|brazil-real": {
-  "src": "img/2026-12-13-brazil-real.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Banco_Central_Hispano_Madrid.jpg",
-  "license": "CC BY-SA 3.0 es",
-  "credit": "Sanva1959",
-  "title": "Banco Central Hispano Madrid.jpg",
-  "he": "בניין הבנק המרכזי של ברזיל בברזיליה",
-  "pending": true
+  "none": true
  },
  "2026-12-13|s-sudan": {
-  "src": "img/2026-12-13-s-sudan.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:South_Sudan_ESA401173.jpg",
-  "license": "CC BY-SA 3.0 igo",
-  "credit": "European Space Agency",
-  "title": "South Sudan ESA401173.jpg",
-  "he": "סיוע מזון של תוכנית המזון העולמית בדרום סודן",
-  "pending": true
+  "none": true
  }
 }
