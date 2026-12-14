@@ -4541,5 +4541,86 @@
  },
  "2026-12-13|s-sudan": {
   "none": true
+ },
+ "2026-12-14|hormuz": {
+  "src": "img/2026-12-14-hormuz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Khalig-fars-Persian-Gulf_04.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Mostafameraji",
+  "title": "Khalig-fars-Persian-Gulf 04.jpg",
+  "he": "מכלית נפט במצר הורמוז",
+  "pending": true
+ },
+ "2026-12-14|yemen": {
+  "src": "img/2026-12-14-yemen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline_showing_the_King_Abdullah_Financial_District_(KAFD)_and_the_famous_Kingdom_Tower_.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "B.alotaby",
+  "title": "Riyadh Skyline showing the King Abdullah Financial District (KAFD) and the famous Kingdom Tower .jpg",
+  "he": "רובע הפיננסים המלך עבדאללה בריאד",
+  "pending": true
+ },
+ "2026-12-14|g20": {
+  "src": "img/2026-12-14-g20.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_and_First_Lady_Melania_Trump_welcome_Xi_Jinping_and_Peng_Liyuan_to_Mar-a-Lago.jpg",
+  "license": "Public domain",
+  "credit": "Office of U.S. President",
+  "title": "President Donald Trump and First Lady Melania Trump welcome Xi Jinping and Peng Liyuan to Mar-a-Lago.jpg",
+  "he": "טראמפ ושי ג׳ינפינג בפגישה",
+  "pending": true
+ },
+ "2026-12-14|japan": {
+  "src": "img/2026-12-14-japan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Head_Office,_Tokyo_-_Aug_29,_2011.jpg",
+  "license": "CC BY-SA 2.0",
+  "credit": "yt_siden",
+  "title": "Bank of Japan Head Office, Tokyo - Aug 29, 2011.jpg",
+  "he": "בניין בנק יפן בטוקיו",
+  "pending": true
+ },
+ "2026-12-14|ai-selloff": {
+  "src": "img/2026-12-14-ai-selloff.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg",
+  "license": "CC BY-SA 3.0",
+  "credit": "BalticServers.com",
+  "title": "BalticServers data center.jpg",
+  "he": "שרתים בחוות שרתים",
+  "pending": true
+ },
+ "2026-12-14|vance-globalism": {
+  "src": "img/2026-12-14-vance-globalism.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vice_President_JD_Vance_is_sworn_in_(01).jpg",
+  "license": "Public domain",
+  "credit": "Office of Vice President of the United States",
+  "title": "Vice President JD Vance is sworn in (01).jpg",
+  "he": "סגן הנשיא ג׳יי.די ואנס",
+  "pending": true
+ },
+ "2026-12-14|ukraine": {
+  "src": "img/2026-12-14-ukraine.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:President_Trump_and_Ukrainian_President_Zelenskyy_Clash_During_Meeting_in_Oval_Office,_Feb._28,_2025.jpg",
+  "license": "Public domain",
+  "credit": "The White House",
+  "title": "President Trump and Ukrainian President Zelenskyy Clash During Meeting in Oval Office, Feb. 28, 2025.jpg",
+  "he": "זלנסקי וטראמפ בפגישה",
+  "pending": true
+ },
+ "2026-12-14|nigeria": {
+  "src": "img/2026-12-14-nigeria.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Deputy_Secretary_Alphonso_Jackson_with_Nigeria%27s_Vice_President_Atiku_Abubakar_-_DPLA_-_9166466a2aed46998df1c431499dfb31.JPG",
+  "license": "Public domain",
+  "credit": "Department of Housing and Urban Development. Office of the Chief Human Capital O",
+  "title": "Deputy Secretary Alphonso Jackson with Nigeria's Vice President Atiku Abubakar - DPLA - 9166466a2aed46998df1c431499dfb31.JPG",
+  "he": "אטיקו אבובקר",
+  "pending": true
+ },
+ "2026-12-14|haiti": {
+  "src": "img/2026-12-14-haiti.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nayib_Bukele_(53255923063_6fe7d10a1b_o).jpg",
+  "license": "CC0",
+  "credit": "Casa Presidencial El Salvador",
+  "title": "Nayib Bukele (53255923063 6fe7d10a1b o).jpg",
+  "he": "נשיא אל סלבדור נאיב בוקלה",
+  "pending": true
  }
 }
