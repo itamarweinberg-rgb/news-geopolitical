@@ -4597,59 +4597,13 @@
  "2026-12-14|serbia-blast": {
   "none": true
  },
- "2026-12-15|hormuz": {
-  "src": "img/2026-12-15-hormuz.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Khasab_central_square.JPG",
-  "license": "CC BY-SA 3.0",
-  "credit": "Jc8136",
-  "title": "Khasab central square.JPG",
-  "he": "העיר חסב שבחצי האי מוסנדם",
-  "pending": true
- },
- "2026-12-15|g20": {
-  "src": "img/2026-12-15-g20.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Doral_Golf_Resort_%26_Spa_Clubhouse_-_back.jpg",
-  "license": "CC BY-SA 3.0",
-  "credit": "Andreas Sandberg",
-  "title": "Doral Golf Resort & Spa Clubhouse - back.jpg",
-  "he": "אתר הנופש של טראמפ בדורל",
-  "pending": true
- },
- "2026-12-15|india-us": {
-  "src": "img/2026-12-15-india-us.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_at_Night.jpg",
-  "license": "CC BY-SA 3.0",
-  "credit": "Cididity Hat",
-  "title": "Mumbai Skyline at Night.jpg",
-  "he": "קו הרקיע של מומבאי",
-  "pending": true
- },
- "2026-12-15|wallstreet": {
-  "src": "img/2026-12-15-wallstreet.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:270_Park_Ave_NYC_Apr_2021_demolition.jpg",
-  "license": "CC BY-SA 3.0",
-  "credit": "Percival Kestreltail",
-  "title": "270 Park Ave NYC Apr 2021 demolition.jpg",
-  "he": "מטה ג׳יי פי מורגן בניו יורק",
-  "pending": true
- },
- "2026-12-15|hk-stocks": {
-  "src": "img/2026-12-15-hk-stocks.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Seoul_Skyline_(6907571755).jpg",
-  "license": "CC BY-SA 2.0",
-  "credit": "Jimmy McIntyre - Editor HDR One Magazine",
-  "title": "Seoul Skyline (6907571755).jpg",
-  "he": "קו הרקיע של סיאול",
-  "pending": true
- },
  "2026-12-15|shekel": {
   "src": "img/2026-12-15-shekel.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Israel.jpg",
   "license": "CC BY-SA 4.0",
   "credit": "אורי פרקש",
   "title": "Bank of Israel.jpg",
-  "he": "בניין בנק ישראל בירושלים",
-  "pending": true
+  "he": "בניין בנק ישראל בירושלים"
  },
  "2026-12-15|ukraine": {
   "src": "img/2026-12-15-ukraine.jpg",
@@ -4657,8 +4611,7 @@
   "license": "CC BY 4.0",
   "credit": "Russian President’s official website",
   "title": "Putin at Russian Chapel, Vršič.jpg",
-  "he": "פוטין בקרמלין",
-  "pending": true
+  "he": "ולדימיר פוטין בטקס בסלובניה, 2016"
  },
  "2026-12-15|ebola": {
   "src": "img/2026-12-15-ebola.jpg",
@@ -4666,7 +4619,18 @@
   "license": "CC BY-SA 2.0",
   "credit": "MONUSCO Photos",
   "title": "SECRETARY-GENERAL’S VISIT TO THE DEMOCRATIC REPUBLIC OF THE CONGO (48710362351).jpg",
-  "he": "מרכז טיפול באבולה בקונגו",
-  "pending": true
+  "he": "מזכ״ל האו״ם אנטוניו גוטרש בביקור בקונגו, 2019"
+ },
+ "2026-12-15|g20": {
+  "none": true
+ },
+ "2026-12-15|hk-stocks": {
+  "none": true
+ },
+ "2026-12-15|hormuz": {
+  "none": true
+ },
+ "2026-12-15|wallstreet": {
+  "none": true
  }
 }
