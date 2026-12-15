@@ -4639,8 +4639,7 @@
   "license": "Public domain",
   "credit": "The White House",
   "title": "President Donald J. Trump and Indian Prime Minister Narendra Modi (02).jpg",
-  "he": "ראש ממשלת הודו נרנדרה מודי ודונלד טראמפ",
-  "pending": true
+  "he": "ראש ממשלת הודו נרנדרה מודי ודונלד טראמפ בבית הלבן"
  },
  "2026-12-15|kenya-bank": {
   "src": "img/2026-12-15-kenya-bank.jpg",
@@ -4650,5 +4649,8 @@
   "title": "Kenyan monument in front of a Bank of India building.jpg",
   "he": "בניין הבנק המרכזי של קניה בניירובי",
   "pending": true
+ },
+ "2026-12-15|saudi-oil": {
+  "none": true
  }
 }
