@@ -4632,5 +4632,23 @@
  },
  "2026-12-15|wallstreet": {
   "none": true
+ },
+ "2026-12-15|india-us": {
+  "src": "img/2026-12-15-india-us.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_and_Indian_Prime_Minister_Narendra_Modi_(02).jpg",
+  "license": "Public domain",
+  "credit": "The White House",
+  "title": "President Donald J. Trump and Indian Prime Minister Narendra Modi (02).jpg",
+  "he": "ראש ממשלת הודו נרנדרה מודי ודונלד טראמפ",
+  "pending": true
+ },
+ "2026-12-15|kenya-bank": {
+  "src": "img/2026-12-15-kenya-bank.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kenyan_monument_in_front_of_a_Bank_of_India_building.jpg",
+  "license": "CC BY-SA 3.0",
+  "credit": "K.Gituma",
+  "title": "Kenyan monument in front of a Bank of India building.jpg",
+  "he": "בניין הבנק המרכזי של קניה בניירובי",
+  "pending": true
  }
 }
