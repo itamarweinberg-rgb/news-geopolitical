@@ -4465,11 +4465,12 @@
  },
  "2026-12-12|colombia": {
   "src": "img/2026-12-12-colombia.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Gustavo_Petro_with_Sandra_Urrutia.jpg",
-  "license": "CC BY 3.0",
-  "credit": "Ministerio TIC Colombia",
-  "title": "Gustavo Petro with Sandra Urrutia.jpg",
-  "he": "נשיא קולומביה גוסטבו פטרו (משמאל) בטקס השבעת שרה"
+  "page": "https://commons.wikimedia.org/wiki/File:Abelardo_de_la_Espriella_Candidato_presidencial_Colombia.jpg",
+  "license": "CC0",
+  "credit": "Abelardo de la Espriella",
+  "title": "Abelardo de la Espriella Candidato presidencial Colombia.jpg",
+  "he": "נשיא קולומביה אבלרדו דה לה אספריאה, בתקופת מערכת הבחירות",
+  "pending": true
  },
  "2026-12-12|sa-us": {
   "none": true
@@ -4659,8 +4660,7 @@
   "license": "Public domain",
   "credit": "Federalreserve",
   "title": "Eccles Building (26088200676).jpg",
-  "he": "בניין הפדרל ריזרב בוושינגטון",
-  "pending": true
+  "he": "בניין הפדרל ריזרב בוושינגטון"
  },
  "2026-12-16|f35-mideast": {
   "src": "img/2026-12-16-f35-mideast.jpg",
@@ -4668,8 +4668,7 @@
   "license": "Public domain",
   "credit": "White House",
   "title": "Donald Trump & Recep Tayyip Erdoğan on September 25, 2025 (1).jpg",
-  "he": "ארדואן וטראמפ בפגישה רשמית",
-  "pending": true
+  "he": "ארדואן וטראמפ בפגישה רשמית"
  },
  "2026-12-16|shekel": {
   "src": "img/2026-12-16-shekel.jpg",
@@ -4677,8 +4676,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "אורי פרקש",
   "title": "Bank of Israel.jpg",
-  "he": "בניין בנק ישראל בירושלים",
-  "pending": true
+  "he": "בניין בנק ישראל בירושלים"
  },
  "2026-12-16|g20": {
   "src": "img/2026-12-16-g20.jpg",
@@ -4686,26 +4684,13 @@
   "license": "Public domain",
   "credit": "Office of U.S. President",
   "title": "President Donald Trump and First Lady Melania Trump welcome Xi Jinping and Peng Liyuan to Mar-a-Lago.jpg",
-  "he": "טראמפ ושי ג׳ינפינג בפגישה",
-  "pending": true
+  "he": "טראמפ ושי ג׳ינפינג בפגישה"
  },
  "2026-12-16|hormuz": {
-  "src": "img/2026-12-16-hormuz.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Khalig-fars-Persian-Gulf_02.jpg",
-  "license": "CC BY-SA 4.0",
-  "credit": "Mostafameraji",
-  "title": "Khalig-fars-Persian-Gulf 02.jpg",
-  "he": "מכלית נפט במצר הורמוז",
-  "pending": true
+  "none": true
  },
  "2026-12-16|ukraine": {
-  "src": "img/2026-12-16-ukraine.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Steve_Witkoff_meets_members_of_hostages_families_forum_in_Tel_Aviv_on_May_13th_2025_-_9.jpg",
-  "license": "CC BY 2.0",
-  "credit": "U.S. Embassy Jerusalem",
-  "title": "Steve Witkoff meets members of hostages families forum in Tel Aviv on May 13th 2025 - 9.jpg",
-  "he": "השליח האמריקאי סטיב ויטקוף",
-  "pending": true
+  "none": true
  },
  "2026-12-16|japan": {
   "src": "img/2026-12-16-japan.jpg",
@@ -4713,8 +4698,7 @@
   "license": "CC BY-SA 2.0",
   "credit": "yt_siden",
   "title": "Bank of Japan Head Office, Tokyo - Aug 29, 2011.jpg",
-  "he": "בניין המטה של בנק יפן בטוקיו",
-  "pending": true
+  "he": "בניין המטה של בנק יפן בטוקיו"
  },
  "2026-12-16|us-ndaa": {
   "src": "img/2026-12-16-us-ndaa.jpg",
@@ -4722,8 +4706,7 @@
   "license": "CC BY-SA 3.0",
   "credit": "Martin Falbisoner",
   "title": "US Capitol west side.JPG",
-  "he": "בניין הקפיטול בוושינגטון",
-  "pending": true
+  "he": "בניין הקפיטול בוושינגטון"
  },
  "2026-12-16|colombia": {
   "src": "img/2026-12-16-colombia.jpg",
@@ -4731,7 +4714,15 @@
   "license": "CC0",
   "credit": "Abelardo de la Espriella",
   "title": "Abelardo de la Espriella Candidato presidencial Colombia.jpg",
-  "he": "נשיא קולומביה אבלרדו דה לה אספריאה",
-  "pending": true
+  "he": "נשיא קולומביה אבלרדו דה לה אספריאה, בתקופת מערכת הבחירות"
+ },
+ "2026-12-16|iraq-militias": {
+  "none": true
+ },
+ "2026-12-16|serbia-blast": {
+  "none": true
+ },
+ "2026-12-16|sudan": {
+  "none": true
  }
 }
