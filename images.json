@@ -4652,5 +4652,86 @@
  },
  "2026-12-15|saudi-oil": {
   "none": true
+ },
+ "2026-12-16|wallstreet": {
+  "src": "img/2026-12-16-wallstreet.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
+  "license": "Public domain",
+  "credit": "Federalreserve",
+  "title": "Eccles Building (26088200676).jpg",
+  "he": "בניין הפדרל ריזרב בוושינגטון",
+  "pending": true
+ },
+ "2026-12-16|f35-mideast": {
+  "src": "img/2026-12-16-f35-mideast.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_%26_Recep_Tayyip_Erdo%C4%9Fan_on_September_25,_2025_(1).jpg",
+  "license": "Public domain",
+  "credit": "White House",
+  "title": "Donald Trump & Recep Tayyip Erdoğan on September 25, 2025 (1).jpg",
+  "he": "ארדואן וטראמפ בפגישה רשמית",
+  "pending": true
+ },
+ "2026-12-16|shekel": {
+  "src": "img/2026-12-16-shekel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Israel.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "אורי פרקש",
+  "title": "Bank of Israel.jpg",
+  "he": "בניין בנק ישראל בירושלים",
+  "pending": true
+ },
+ "2026-12-16|g20": {
+  "src": "img/2026-12-16-g20.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_and_First_Lady_Melania_Trump_welcome_Xi_Jinping_and_Peng_Liyuan_to_Mar-a-Lago.jpg",
+  "license": "Public domain",
+  "credit": "Office of U.S. President",
+  "title": "President Donald Trump and First Lady Melania Trump welcome Xi Jinping and Peng Liyuan to Mar-a-Lago.jpg",
+  "he": "טראמפ ושי ג׳ינפינג בפגישה",
+  "pending": true
+ },
+ "2026-12-16|hormuz": {
+  "src": "img/2026-12-16-hormuz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Khalig-fars-Persian-Gulf_02.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Mostafameraji",
+  "title": "Khalig-fars-Persian-Gulf 02.jpg",
+  "he": "מכלית נפט במצר הורמוז",
+  "pending": true
+ },
+ "2026-12-16|ukraine": {
+  "src": "img/2026-12-16-ukraine.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Steve_Witkoff_meets_members_of_hostages_families_forum_in_Tel_Aviv_on_May_13th_2025_-_9.jpg",
+  "license": "CC BY 2.0",
+  "credit": "U.S. Embassy Jerusalem",
+  "title": "Steve Witkoff meets members of hostages families forum in Tel Aviv on May 13th 2025 - 9.jpg",
+  "he": "השליח האמריקאי סטיב ויטקוף",
+  "pending": true
+ },
+ "2026-12-16|japan": {
+  "src": "img/2026-12-16-japan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_Head_Office,_Tokyo_-_Aug_29,_2011.jpg",
+  "license": "CC BY-SA 2.0",
+  "credit": "yt_siden",
+  "title": "Bank of Japan Head Office, Tokyo - Aug 29, 2011.jpg",
+  "he": "בניין המטה של בנק יפן בטוקיו",
+  "pending": true
+ },
+ "2026-12-16|us-ndaa": {
+  "src": "img/2026-12-16-us-ndaa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+  "license": "CC BY-SA 3.0",
+  "credit": "Martin Falbisoner",
+  "title": "US Capitol west side.JPG",
+  "he": "בניין הקפיטול בוושינגטון",
+  "pending": true
+ },
+ "2026-12-16|colombia": {
+  "src": "img/2026-12-16-colombia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Abelardo_de_la_Espriella_Candidato_presidencial_Colombia.jpg",
+  "license": "CC0",
+  "credit": "Abelardo de la Espriella",
+  "title": "Abelardo de la Espriella Candidato presidencial Colombia.jpg",
+  "he": "נשיא קולומביה אבלרדו דה לה אספריאה",
+  "pending": true
  }
 }
