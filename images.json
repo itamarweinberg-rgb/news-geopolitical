@@ -4724,5 +4724,32 @@
  },
  "2026-12-16|sudan": {
   "none": true
+ },
+ "2026-12-17|hormuz": {
+  "src": "img/2026-12-17-hormuz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "ITookSomePhotos",
+  "title": "Solomon Sea (oil tanker), in the Solent, England.jpg",
+  "he": "מכלית נפט בלב ים",
+  "pending": true
+ },
+ "2026-12-17|wallstreet": {
+  "src": "img/2026-12-17-wallstreet.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wall_Street_-_New_York_Stock_Exchange.jpg",
+  "license": "CC BY-SA 3.0",
+  "credit": "Carlos Delgado",
+  "title": "Wall Street - New York Stock Exchange.jpg",
+  "he": "בניין הבורסה לניירות ערך בניו יורק",
+  "pending": true
+ },
+ "2026-12-17|korea": {
+  "src": "img/2026-12-17-korea.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago,_Palm_Beach._FL,_US.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Jud McCranie",
+  "title": "Mar-a-Lago, Palm Beach. FL, US.jpg",
+  "he": "אחוזת מאר-א-לאגו בפלורידה",
+  "pending": true
  }
 }
