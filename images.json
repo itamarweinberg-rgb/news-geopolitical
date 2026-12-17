@@ -4731,8 +4731,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "ITookSomePhotos",
   "title": "Solomon Sea (oil tanker), in the Solent, England.jpg",
-  "he": "מכלית נפט בלב ים",
-  "pending": true
+  "he": "מכלית נפט בלב ים"
  },
  "2026-12-17|wallstreet": {
   "src": "img/2026-12-17-wallstreet.jpg",
@@ -4740,17 +4739,10 @@
   "license": "CC BY-SA 3.0",
   "credit": "Carlos Delgado",
   "title": "Wall Street - New York Stock Exchange.jpg",
-  "he": "בניין הבורסה לניירות ערך בניו יורק",
-  "pending": true
+  "he": "בניין הבורסה לניירות ערך בניו יורק"
  },
  "2026-12-17|ecb": {
-  "src": "img/2026-12-17-ecb.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Christine_Lagarde_at_the_Singapore_Fintech_Festival.jpg",
-  "license": "CC BY-SA 4.0",
-  "credit": "Eesan1969",
-  "title": "Christine Lagarde at the Singapore Fintech Festival.jpg",
-  "he": "נשיאת הבנק המרכזי האירופי כריסטין לגארד",
-  "pending": true
+  "none": true
  },
  "2026-12-17|yemen": {
   "src": "img/2026-12-17-yemen.jpg",
@@ -4758,7 +4750,18 @@
   "license": "CC BY-SA 3.0",
   "credit": "https://www.flickr.com/people/69061470@N05",
   "title": "Flickr - Government Press Office (GPO) - Patriot missiles being launched to intercept an Iraqi Scud missile.jpg",
-  "he": "משגר טילי פטריוט",
-  "pending": true
+  "he": "שיגור טילי פטריוט ליירוט טיל (צילום ארכיון)"
+ },
+ "2026-12-17|ukraine": {
+  "none": true
+ },
+ "2026-12-17|iraq-kurds": {
+  "none": true
+ },
+ "2026-12-17|brazil-labor": {
+  "none": true
+ },
+ "2026-12-17|korea": {
+  "none": true
  }
 }
