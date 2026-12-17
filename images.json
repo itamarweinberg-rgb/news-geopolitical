@@ -4742,5 +4742,23 @@
   "title": "Wall Street - New York Stock Exchange.jpg",
   "he": "בניין הבורסה לניירות ערך בניו יורק",
   "pending": true
+ },
+ "2026-12-17|ecb": {
+  "src": "img/2026-12-17-ecb.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Christine_Lagarde_at_the_Singapore_Fintech_Festival.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Eesan1969",
+  "title": "Christine Lagarde at the Singapore Fintech Festival.jpg",
+  "he": "נשיאת הבנק המרכזי האירופי כריסטין לגארד",
+  "pending": true
+ },
+ "2026-12-17|yemen": {
+  "src": "img/2026-12-17-yemen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Patriot_missiles_being_launched_to_intercept_an_Iraqi_Scud_missile.jpg",
+  "license": "CC BY-SA 3.0",
+  "credit": "https://www.flickr.com/people/69061470@N05",
+  "title": "Flickr - Government Press Office (GPO) - Patriot missiles being launched to intercept an Iraqi Scud missile.jpg",
+  "he": "משגר טילי פטריוט",
+  "pending": true
  }
 }
