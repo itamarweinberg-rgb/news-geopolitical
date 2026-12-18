@@ -4770,8 +4770,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "Coolcaesar",
   "title": "NVIDIA Headquarters.jpg",
-  "he": "מטה אנבידיה בסנטה קלרה",
-  "pending": true
+  "he": "מטה אנבידיה בסנטה קלרה"
  },
  "2026-12-18|ecb": {
   "src": "img/2026-12-18-ecb.jpg",
@@ -4779,8 +4778,7 @@
   "license": "CC BY-SA 3.0 de",
   "credit": "Thomas Wolf, www.foto-tw.de",
   "title": "Europäische Zentralbank Frankfurt.jpg",
-  "he": "מטה הבנק המרכזי האירופי בפרנקפורט",
-  "pending": true
+  "he": "מטה הבנק המרכזי האירופי בפרנקפורט"
  },
  "2026-12-18|hormuz": {
   "src": "img/2026-12-18-hormuz.jpg",
@@ -4788,8 +4786,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "ITookSomePhotos",
   "title": "Solomon Sea (oil tanker), in the Solent, England.jpg",
-  "he": "מכלית נפט בלב ים",
-  "pending": true
+  "he": "מכלית נפט בלב ים"
  },
  "2026-12-18|japan": {
   "src": "img/2026-12-18-japan.jpg",
@@ -4797,8 +4794,7 @@
   "license": "CC BY 4.0",
   "credit": "内閣官房内閣広報室",
   "title": "Shigeru Ishiba, Kazuo Ueda 20241002.jpg",
-  "he": "נגיד בנק יפן קאזואו אואדה",
-  "pending": true
+  "he": "נגיד בנק יפן קאזואו אואדה (משמאל) עם ראש הממשלה דאז שיגרו אישיבה"
  },
  "2026-12-18|shekel": {
   "src": "img/2026-12-18-shekel.jpg",
@@ -4806,8 +4802,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "אורי פרקש",
   "title": "Bank of Israel.jpg",
-  "he": "בניין בנק ישראל בירושלים",
-  "pending": true
+  "he": "בניין בנק ישראל בירושלים"
  },
  "2026-12-18|philippines": {
   "src": "img/2026-12-18-philippines.jpg",
@@ -4815,16 +4810,21 @@
   "license": "CC BY 2.0",
   "credit": "George Parrilla",
   "title": "Sara Duterte interview.jpg",
-  "he": "סגנית נשיא הפיליפינים שרה דוטרטה",
-  "pending": true
+  "he": "סגנית נשיא הפיליפינים שרה דוטרטה"
  },
  "2026-12-18|sahel": {
-  "src": "img/2026-12-18-sahel.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%83%D8%A7%D9%84_%D8%B9%D9%8A%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1.jpg",
-  "license": "CC BY-SA 4.0",
-  "credit": "Mehdibelhaj",
-  "title": "الكال عير النيجر.jpg",
-  "he": "רועי גמלים בסאהל",
-  "pending": true
+  "none": true
+ },
+ "2026-12-18|yemen": {
+  "none": true
+ },
+ "2026-12-18|iran-abroad": {
+  "none": true
+ },
+ "2026-12-18|ukraine": {
+  "none": true
+ },
+ "2026-12-18|venezuela": {
+  "none": true
  }
 }
