@@ -4826,5 +4826,68 @@
  },
  "2026-12-18|venezuela": {
   "none": true
+ },
+ "2026-12-19|hormuz": {
+  "src": "img/2026-12-19-hormuz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "ITookSomePhotos",
+  "title": "Solomon Sea (oil tanker), in the Solent, England.jpg",
+  "he": "מכלית נפט בים",
+  "pending": true
+ },
+ "2026-12-19|wallstreet": {
+  "src": "img/2026-12-19-wallstreet.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Federal_Reserve_Board_1915.jpg",
+  "license": "Public domain",
+  "credit": "Bain News Service, publisher",
+  "title": "The Federal Reserve Board 1915.jpg",
+  "he": "נשיא הפד של ניו יורק ג׳ון ויליאמס",
+  "pending": true
+ },
+ "2026-12-19|korea": {
+  "src": "img/2026-12-19-korea.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Building_in_Philly_Shipyard.jpg",
+  "license": "CC BY-SA 2.0",
+  "credit": "SteelMaster Buildings",
+  "title": "Building in Philly Shipyard.jpg",
+  "he": "מספנת הנווה בפילדלפיה",
+  "pending": true
+ },
+ "2026-12-19|saudi-nuclear": {
+  "src": "img/2026-12-19-saudi-nuclear.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_meets_with_Mohammed_bin_Salman_bin_Abdulaziz_Al_Saud,_March_2017.jpg",
+  "license": "Public domain",
+  "credit": "The White House from Washington, DC",
+  "title": "Donald Trump meets with Mohammed bin Salman bin Abdulaziz Al Saud, March 2017.jpg",
+  "he": "יורש העצר הסעודי מוחמד בן סלמאן והנשיא טראמפ",
+  "pending": true
+ },
+ "2026-12-19|ebola": {
+  "src": "img/2026-12-19-ebola.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tedros_Adhanom_Ghebreyesus_(44834995345).jpg",
+  "license": "CC BY-SA 2.0",
+  "credit": "MONUSCO Photos",
+  "title": "Tedros Adhanom Ghebreyesus (44834995345).jpg",
+  "he": "מנכ״ל ארגון הבריאות העולמי טדרוס אדהנום גברייסוס",
+  "pending": true
+ },
+ "2026-12-19|ukraine": {
+  "src": "img/2026-12-19-ukraine.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Port_of_Odesa_27.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Zinnsoldat",
+  "title": "Port of Odesa 27.jpg",
+  "he": "נמל אודסה",
+  "pending": true
+ },
+ "2026-12-19|eu-india": {
+  "src": "img/2026-12-19-eu-india.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "EmDee",
+  "title": "Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg",
+  "he": "בניין הברלמון, מטה הנציבות האירופית בבריסל",
+  "pending": true
  }
 }
