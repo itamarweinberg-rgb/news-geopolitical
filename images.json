@@ -4915,5 +4915,32 @@
  },
  "2026-12-20|colombia": {
   "none": true
+ },
+ "2026-12-20|ratehikes": {
+  "src": "img/2026-12-20-ratehikes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Swearing-In_Ceremony_of_the_Deputy_Secretary-General_to_the_President,_political_appointees_of_the_Executive_Yuan,_and_the_ambassadors_2023-04-18.jpg",
+  "license": "CC BY 2.0",
+  "credit": "Makoto Lin / Office of the President (中華民國總統府)",
+  "title": "Swearing-In Ceremony of the Deputy Secretary-General to the President, political appointees of the Executive Yuan, and the ambassadors 2023-04-18.jpg",
+  "he": "נגיד הבנק המרכזי של טייוואן יאנג צ׳ין-לונג",
+  "pending": true
+ },
+ "2026-12-20|argentina": {
+  "src": "img/2026-12-20-argentina.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mf_2017_01_10_luis_caputo_juro_como_ministro.jpg",
+  "license": "CC BY 4.0",
+  "credit": "[argentina.gob.ar Gobierno argentino]",
+  "title": "Mf 2017 01 10 luis caputo juro como ministro.jpg",
+  "he": "שר הכלכלה של ארגנטינה לואיס קפוטו",
+  "pending": true
+ },
+ "2026-12-20|ebola": {
+  "src": "img/2026-12-20-ebola.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Congo_River_from_Kinshasa_in_Democratic_Republic_of_the_Congo_(DRC).jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "EdwinAlden.1995",
+  "title": "Congo River from Kinshasa in Democratic Republic of the Congo (DRC).jpg",
+  "he": "נהר קונגו ליד קינשסה",
+  "pending": true
  }
 }
