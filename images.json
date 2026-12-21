@@ -4933,5 +4933,50 @@
  },
  "2026-12-20|tunisia": {
   "none": true
+ },
+ "2026-12-21|hormuz": {
+  "src": "img/2026-12-21-hormuz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:STS004-37-716_-_Strait_of_Hormuz.jpg",
+  "license": "Public domain",
+  "credit": "NASA",
+  "title": "STS004-37-716 - Strait of Hormuz.jpg",
+  "he": "מצר הורמוז מהחלל",
+  "pending": true
+ },
+ "2026-12-21|iran": {
+  "src": "img/2026-12-21-iran.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:South_Pars_Horizon.jpg",
+  "license": "CC BY-SA 3.0",
+  "credit": "Alireza824",
+  "title": "South Pars Horizon.jpg",
+  "he": "מתקני שדה הגז פארס הדרומי",
+  "pending": true
+ },
+ "2026-12-21|ukraine": {
+  "src": "img/2026-12-21-ukraine.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Росавтодор",
+  "title": "Крымский мост 21 декабря 2019 года.jpg",
+  "he": "גשר קרים מעל מצר קרץ׳",
+  "pending": true
+ },
+ "2026-12-21|serbia-blast": {
+  "src": "img/2026-12-21-serbia-blast.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:GRU_new_headquarters_opening_04.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Пресс-служба Президента России",
+  "title": "GRU new headquarters opening 04.jpg",
+  "he": "מטה המודיעין הצבאי הרוסי במוסקבה",
+  "pending": true
+ },
+ "2026-12-21|lebanon": {
+  "src": "img/2026-12-21-lebanon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:COP31_-_Navwaf_Salam_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Xuthoria",
+  "title": "COP31 - Navwaf Salam 01.jpg",
+  "he": "ראש ממשלת לבנון נוואף סלאם",
+  "pending": true
  }
 }
