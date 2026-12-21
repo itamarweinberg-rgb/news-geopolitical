@@ -4970,8 +4970,7 @@
   "license": "Public domain",
   "credit": "U.S. Department of State",
   "title": "Secretary Rubio Meets with Saudi Arabian diplomats at Riyadh embassy 54335639890.jpg",
-  "he": "מזכיר המדינה האמריקאי מרקו רוביו",
-  "pending": true
+  "he": "מזכיר המדינה האמריקאי מרקו רוביו עם דיפלומטים סעודים"
  },
  "2026-12-21|drc": {
   "src": "img/2026-12-21-drc.jpg",
@@ -4979,7 +4978,15 @@
   "license": "CC BY-SA 2.0",
   "credit": "MONUSCO Photos",
   "title": "HE Mr Joseph Kabila Kabange, President of DRC in a handshake with a member of the delegation of the UN Secretary General. (24902782829).jpg",
-  "he": "נשיא קונגו לשעבר ז׳וזף קבילה",
-  "pending": true
+  "he": "ז׳וזף קבילה, אז נשיא קונגו, בפגישה עם משלחת האו״ם"
+ },
+ "2026-12-21|chip-controls": {
+  "none": true
+ },
+ "2026-12-21|un-chief": {
+  "none": true
+ },
+ "2026-12-21|waico": {
+  "none": true
  }
 }
