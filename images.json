@@ -4963,5 +4963,23 @@
  },
  "2026-12-21|yemen": {
   "none": true
+ },
+ "2026-12-21|hormuz": {
+  "src": "img/2026-12-21-hormuz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Secretary_Rubio_Meets_with_Saudi_Arabian_diplomats_at_Riyadh_embassy_54335639890.jpg",
+  "license": "Public domain",
+  "credit": "U.S. Department of State",
+  "title": "Secretary Rubio Meets with Saudi Arabian diplomats at Riyadh embassy 54335639890.jpg",
+  "he": "מזכיר המדינה האמריקאי מרקו רוביו",
+  "pending": true
+ },
+ "2026-12-21|drc": {
+  "src": "img/2026-12-21-drc.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HE_Mr_Joseph_Kabila_Kabange,_President_of_DRC_in_a_handshake_with_a_member_of_the_delegation_of_the_UN_Secretary_General._(24902782829).jpg",
+  "license": "CC BY-SA 2.0",
+  "credit": "MONUSCO Photos",
+  "title": "HE Mr Joseph Kabila Kabange, President of DRC in a handshake with a member of the delegation of the UN Secretary General. (24902782829).jpg",
+  "he": "נשיא קונגו לשעבר ז׳וזף קבילה",
+  "pending": true
  }
 }
