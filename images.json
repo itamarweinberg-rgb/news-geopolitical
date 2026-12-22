@@ -4989,41 +4989,13 @@
  "2026-12-21|waico": {
   "none": true
  },
- "2026-12-22|gulf": {
-  "src": "img/2026-12-22-gulf.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Kuwait_City_Skyline_at_Night_3.jpg",
-  "license": "CC BY 4.0",
-  "credit": "Zairon",
-  "title": "Kuwait City Skyline at Night 3.jpg",
-  "he": "קו הרקיע של העיר כוויית",
-  "pending": true
- },
- "2026-12-22|chip-controls": {
-  "src": "img/2026-12-22-chip-controls.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
-  "license": "CC BY-SA 4.0",
-  "credit": "Coolcaesar",
-  "title": "NVIDIA Headquarters.jpg",
-  "he": "מטה אנבידיה בסנטה קלרה",
-  "pending": true
- },
  "2026-12-22|bonds": {
   "src": "img/2026-12-22-bonds.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Wall_Street_-_New_York_Stock_Exchange.jpg",
   "license": "CC BY-SA 3.0",
   "credit": "Carlos Delgado",
   "title": "Wall Street - New York Stock Exchange.jpg",
-  "he": "בניין הבורסה לניירות ערך בניו יורק",
-  "pending": true
- },
- "2026-12-22|beirut-port": {
-  "src": "img/2026-12-22-beirut-port.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Hafen_von_Beirut.jpg",
-  "license": "CC BY 2.0",
-  "credit": "Ismail Küpeli",
-  "title": "Hafen von Beirut.jpg",
-  "he": "נמל ביירות",
-  "pending": true
+  "he": "שלט וול סטריט מול הבורסה של ניו יורק"
  },
  "2026-12-22|venezuela": {
   "src": "img/2026-12-22-venezuela.jpg",
@@ -5031,8 +5003,7 @@
   "license": "CC BY 2.0",
   "credit": "Luigino Bracci",
   "title": "Jorge Rodríguez, alcalde de Caracas.jpg",
-  "he": "יו״ר האספה הלאומית חורחה רודריגס",
-  "pending": true
+  "he": "יו״ר האספה הלאומית של ונצואלה חורחה רודריגס"
  },
  "2026-12-22|sudan": {
   "src": "img/2026-12-22-sudan.jpg",
@@ -5040,16 +5011,9 @@
   "license": "CC BY 4.0",
   "credit": "Kremlin.ru",
   "title": "Chairman of the Sovereignty Council of Sudan Abdel Fattah Abdelrahman Burhan in October 2019.jpg",
-  "he": "מפקד הצבא הסודני עבד אל-פתאח אל-בורהאן",
-  "pending": true
+  "he": "מפקד הצבא הסודני עבד אל-פתאח אל-בורהאן"
  },
- "2026-12-22|anthropic-stock": {
-  "src": "img/2026-12-22-anthropic-stock.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_Pioneer_Park,_Blick_auf_den_Business_District_--_2022_--_0885.jpg",
-  "license": "CC BY-SA 4.0",
-  "credit": "Dietmar Rabich",
-  "title": "San Francisco (CA, USA), Pioneer Park, Blick auf den Business District -- 2022 -- 0885.jpg",
-  "he": "הרובע הפיננסי של סן פרנסיסקו",
-  "pending": true
+ "2026-12-22|beirut-port": {
+  "none": true
  }
 }
