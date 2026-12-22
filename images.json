@@ -5022,8 +5022,7 @@
   "license": "CC BY-SA 3.0",
   "credit": "MApN",
   "title": "Patriot missile battery Romania 1.jpg",
-  "he": "סוללת טילי פטריוט",
-  "pending": true
+  "he": "סוללת טילי פטריוט"
  },
  "2026-12-22|chip-controls": {
   "src": "img/2026-12-22-chip-controls.jpg",
@@ -5031,8 +5030,7 @@
   "license": "CC0",
   "credit": "Pronoia",
   "title": "Jensen Huang - RTX Blackwell - Nvidia Keynote - CES 2025 Las Vegas (3).jpg",
-  "he": "שבב בינה מלאכותית של אנבידיה",
-  "pending": true
+  "he": "מנכ״ל אנבידיה ג׳נסן הואנג מציג את שבב בלאקוול"
  },
  "2026-12-22|cuba": {
   "src": "img/2026-12-22-cuba.jpg",
@@ -5040,16 +5038,9 @@
   "license": "CC BY 4.0",
   "credit": "The Russian Presidential Press and Information Office",
   "title": "Miguel Díaz-Canel (2018-11-02).jpg",
-  "he": "נשיא קובה מיגל דיאס-קאנל",
-  "pending": true
+  "he": "נשיא קובה מיגל דיאס-קאנל"
  },
  "2026-12-22|anthropic-stock": {
-  "src": "img/2026-12-22-anthropic-stock.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Prime_Minister_meets_with_AI_developers_-_52923262083.jpg",
-  "license": "CC BY 2.0",
-  "credit": "UK Prime Minister",
-  "title": "The Prime Minister meets with AI developers - 52923262083.jpg",
-  "he": "מנכ״ל אנת׳רופיק דריו אמודיי",
-  "pending": true
+  "none": true
  }
 }
