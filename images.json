@@ -5042,5 +5042,14 @@
  },
  "2026-12-22|anthropic-stock": {
   "none": true
+ },
+ "2026-12-23|spain": {
+  "src": "img/2026-12-23-spain.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o_en_Santander_-_52992630177.jpg",
+  "license": "CC BY 2.0",
+  "credit": "Partido Popular de Cantabria",
+  "title": "Alberto Núñez Feijóo en Santander - 52992630177.jpg",
+  "he": "אלברטו נונייס פייחו, מנהיג המפלגה העממית",
+  "pending": true
  }
 }
