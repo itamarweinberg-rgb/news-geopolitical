@@ -5129,5 +5129,14 @@
  },
  "2026-12-24|colombia": {
   "none": true
+ },
+ "2026-12-24|wallstreet": {
+  "src": "img/2026-12-24-wallstreet.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_September_2020_panorama.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "King of Hearts",
+  "title": "Lower Manhattan from Jersey City September 2020 panorama.jpg",
+  "he": "קו הרקיע של דרום מנהטן",
+  "pending": true
  }
 }
