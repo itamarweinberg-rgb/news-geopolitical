@@ -5093,23 +5093,13 @@
  "2026-12-23|ukraine": {
   "none": true
  },
- "2026-12-24|ratehikes": {
-  "src": "img/2026-12-24-ratehikes.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
-  "license": "Public domain",
-  "credit": "Federalreserve",
-  "title": "Eccles Building (26088200676).jpg",
-  "he": "בניין הפדרל ריזרב בוושינגטון",
-  "pending": true
- },
  "2026-12-24|hormuz": {
   "src": "img/2026-12-24-hormuz.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg",
   "license": "CC BY-SA 4.0",
   "credit": "ITookSomePhotos",
   "title": "Solomon Sea (oil tanker), in the Solent, England.jpg",
-  "he": "מכלית נפט בלב ים",
-  "pending": true
+  "he": "מכלית נפט בלב ים"
  },
  "2026-12-24|ebola": {
   "src": "img/2026-12-24-ebola.jpg",
@@ -5117,16 +5107,27 @@
   "license": "Public domain",
   "credit": "CDC/Cynthia Goldsmith",
   "title": "Ebola virus virion.jpg",
-  "he": "נגיף האבולה במיקרוסקופ אלקטרוני",
-  "pending": true
+  "he": "נגיף האבולה במיקרוסקופ אלקטרוני"
+ },
+ "2026-12-24|ratehikes": {
+  "none": true
  },
  "2026-12-24|argentina": {
-  "src": "img/2026-12-24-argentina.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Mf_2017_01_10_luis_caputo_juro_como_ministro.jpg",
-  "license": "CC BY 4.0",
-  "credit": "[argentina.gob.ar Gobierno argentino]",
-  "title": "Mf 2017 01 10 luis caputo juro como ministro.jpg",
-  "he": "שר הכלכלה של ארגנטינה לואיס קאפוטו",
-  "pending": true
+  "none": true
+ },
+ "2026-12-24|chip-controls": {
+  "none": true
+ },
+ "2026-12-24|ukraine": {
+  "none": true
+ },
+ "2026-12-24|s-sudan": {
+  "none": true
+ },
+ "2026-12-24|horn": {
+  "none": true
+ },
+ "2026-12-24|colombia": {
+  "none": true
  }
 }
