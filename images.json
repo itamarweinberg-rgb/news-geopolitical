@@ -5139,17 +5139,7 @@
   "license": "Public domain",
   "credit": "Office of U.S. President",
   "title": "President Donald Trump and First Lady Melania Trump welcome Xi Jinping and Peng Liyuan to Mar-a-Lago.jpg",
-  "he": "נשיא סין שי ג׳ינפינג והנשיא טראמפ",
-  "pending": true
- },
- "2026-12-25|hormuz": {
-  "src": "img/2026-12-25-hormuz.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_(MODIS_2020-12-04).jpg",
-  "license": "Public domain",
-  "credit": "MODIS Land Rapid Response Team, NASA GSFC",
-  "title": "Strait of Hormuz (MODIS 2020-12-04).jpg",
-  "he": "מצר הורמוז מהחלל",
-  "pending": true
+  "he": "שי ג׳ינפינג וטראמפ במאר-א-לאגו, 2017"
  },
  "2026-12-25|ukraine": {
   "src": "img/2026-12-25-ukraine.jpg",
@@ -5157,35 +5147,7 @@
   "license": "CC BY 4.0",
   "credit": "Пресс-служба Президента Российской Федерации",
   "title": "Zelensky, Merkel, Macron, Putin, (2019-12-10) 01.jpg",
-  "he": "זלנסקי ופוטין",
-  "pending": true
- },
- "2026-12-25|rare-earths": {
-  "src": "img/2026-12-25-rare-earths.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Ministry_of_Commerce_of_China_(20210527180200).jpg",
-  "license": "CC BY-SA 4.0",
-  "credit": "N509FZ",
-  "title": "Ministry of Commerce of China (20210527180200).jpg",
-  "he": "משרד המסחר של סין",
-  "pending": true
- },
- "2026-12-25|wallstreet": {
-  "src": "img/2026-12-25-wallstreet.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg",
-  "license": "CC BY 2.0",
-  "credit": "ajay_suresh",
-  "title": "Nasdaq MarketSite (51494550508).jpg",
-  "he": "בניין נאסד״ק בטיימס סקוור",
-  "pending": true
- },
- "2026-12-25|yemen": {
-  "src": "img/2026-12-25-yemen.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:ISS041-E-100622_-_View_of_Saudi_Arabia.jpg",
-  "license": "Public domain",
-  "credit": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
-  "title": "ISS041-E-100622 - View of Saudi Arabia.jpg",
-  "he": "בית הזיקוק בינבע",
-  "pending": true
+  "he": "זלנסקי, מרקל, מקרון ופוטין בפסגת פריז, 2019"
  },
  "2026-12-25|lebanon": {
   "src": "img/2026-12-25-lebanon.jpg",
@@ -5193,8 +5155,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "Xuthoria",
   "title": "COP31 - Navwaf Salam 01.jpg",
-  "he": "ראש ממשלת לבנון נואף סלאם",
-  "pending": true
+  "he": "ראש ממשלת לבנון נואף סלאם"
  },
  "2026-12-25|drc": {
   "src": "img/2026-12-25-drc.jpg",
@@ -5202,16 +5163,21 @@
   "license": "CC BY-SA 2.0",
   "credit": "MONUSCO Photos",
   "title": "Dungu, Haut-Uélé Province, DR Congo As part of operation \"RED KITE\", Moroccan soldiers of MONUSCO train FARDC soldiers (38702370071).jpg",
-  "he": "חיילי צבא קונגו",
-  "pending": true
+  "he": "חיילי צבא קונגו באימון של כוח האו״ם"
+ },
+ "2026-12-25|hormuz": {
+  "none": true
  },
  "2026-12-25|japan": {
-  "src": "img/2026-12-25-japan.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Embassy_of_the_People%27s_Republic_of_China_in_Japan.jpg",
-  "license": "CC BY-SA 3.0",
-  "credit": "Nissy-KITAQ",
-  "title": "Embassy of the People's Republic of China in Japan.jpg",
-  "he": "שגרירות סין בטוקיו",
-  "pending": true
+  "none": true
+ },
+ "2026-12-25|rare-earths": {
+  "none": true
+ },
+ "2026-12-25|wallstreet": {
+  "none": true
+ },
+ "2026-12-25|yemen": {
+  "none": true
  }
 }
