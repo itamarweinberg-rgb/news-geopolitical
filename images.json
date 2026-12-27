@@ -5251,17 +5251,7 @@
   "license": "CC BY 4.0",
   "credit": "The Kremlin, Moscow",
   "title": "Abiy Ahmed - 2019.jpg",
-  "he": "ראש ממשלת אתיופיה אבי אחמד",
-  "pending": true
- },
- "2026-12-27|ukraine": {
-  "src": "img/2026-12-27-ukraine.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Northern_door_of_the_Assumption_Cathedral_in_Moscow_Kremlin,_Moscow_July_2011-3d.jpg",
-  "license": "CC BY-SA 3.0",
-  "credit": "Alvesgaspar edit by Böhringer",
-  "title": "Northern door of the Assumption Cathedral in Moscow Kremlin, Moscow July 2011-3d.jpg",
-  "he": "הקרמלין במוסקבה",
-  "pending": true
+  "he": "ראש ממשלת אתיופיה אבי אחמד"
  },
  "2026-12-27|bangladesh": {
   "src": "img/2026-12-27-bangladesh.jpg",
@@ -5269,8 +5259,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "DelwarHossain",
   "title": "Sheikh Hasina in 2023.jpg",
-  "he": "ראש ממשלת בנגלדש לשעבר שייח׳ חסינה",
-  "pending": true
+  "he": "ראש ממשלת בנגלדש לשעבר שייח׳ חסינה"
  },
  "2026-12-27|pakistan": {
   "src": "img/2026-12-27-pakistan.jpg",
@@ -5278,7 +5267,21 @@
   "license": "CC BY-SA 3.0",
   "credit": "Wittylama",
   "title": "Al Jazeera English Newsroom.jpg",
-  "he": "מטה רשת אל ג׳זירה בדוחה",
-  "pending": true
+  "he": "חדר החדשות של אל ג׳זירה"
+ },
+ "2026-12-27|ukraine": {
+  "none": true
+ },
+ "2026-12-27|iraq-militias": {
+  "none": true
+ },
+ "2026-12-27|ratehikes": {
+  "none": true
+ },
+ "2026-12-27|cyprus": {
+  "none": true
+ },
+ "2026-12-27|sahel": {
+  "none": true
  }
 }
