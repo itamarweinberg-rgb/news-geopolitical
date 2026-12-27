@@ -5236,5 +5236,23 @@
  },
  "2026-12-26|mexico": {
   "none": true
+ },
+ "2026-12-27|cuba": {
+  "src": "img/2026-12-27-cuba.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Uss_hershel_woody_williams_operates_with_the_Kedougou_(1).jpg",
+  "license": "Public domain",
+  "credit": "SGT. Megan Roses",
+  "title": "Uss hershel woody williams operates with the Kedougou (1).jpg",
+  "he": "ספינת הבסיס הימי האמריקאית הרשל וודי ויליאמס",
+  "pending": true
+ },
+ "2026-12-27|ukraine": {
+  "src": "img/2026-12-27-ukraine.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Diego Delso",
+  "title": "Vista general del Kremlin, Moscú, Rusia, 2016-10-03, DD 18-19 HDR.jpg",
+  "he": "הקרמלין במוסקבה",
+  "pending": true
  }
 }
