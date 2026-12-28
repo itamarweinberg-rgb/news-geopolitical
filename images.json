@@ -5283,5 +5283,68 @@
  },
  "2026-12-27|sahel": {
   "none": true
+ },
+ "2026-12-28|chip-controls": {
+  "src": "img/2026-12-28-chip-controls.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_and_First_Lady_Melania_Trump_welcome_Xi_Jinping_and_Peng_Liyuan_to_Mar-a-Lago.jpg",
+  "license": "Public domain",
+  "credit": "Office of U.S. President",
+  "title": "President Donald Trump and First Lady Melania Trump welcome Xi Jinping and Peng Liyuan to Mar-a-Lago.jpg",
+  "he": "נשיא סין שי ג׳ינפינג והנשיא טראמפ",
+  "pending": true
+ },
+ "2026-12-28|bangladesh": {
+  "src": "img/2026-12-28-bangladesh.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_in_2023.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "DelwarHossain",
+  "title": "Sheikh Hasina in 2023.jpg",
+  "he": "שייח׳ חסינה, ראש ממשלת בנגלדש לשעבר",
+  "pending": true
+ },
+ "2026-12-28|gold": {
+  "src": "img/2026-12-28-gold.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gold_bars_from_Spanish_treasure_ships_on_display_at_the_Mel_Fisher_Museum,_Key_West,_Florida.jpg",
+  "license": "CC BY 4.0",
+  "credit": "OKJaguar",
+  "title": "Gold bars from Spanish treasure ships on display at the Mel Fisher Museum, Key West, Florida.jpg",
+  "he": "מטילי זהב",
+  "pending": true
+ },
+ "2026-12-28|iran": {
+  "src": "img/2026-12-28-iran.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Masoud_Pezeshkian_and_Mohammed_Shia%27_Al_Sudani_in_2025.jpg",
+  "license": "CC BY 4.0",
+  "credit": "khamenei.ir",
+  "title": "Masoud Pezeshkian and Mohammed Shia' Al Sudani in 2025.jpg",
+  "he": "נשיא איראן מסעוד פזשכיאן",
+  "pending": true
+ },
+ "2026-12-28|serbia": {
+  "src": "img/2026-12-28-serbia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:National_Assembly_of_Serbia_building_(by_Pudelek).JPG",
+  "license": "CC BY-SA 3.0 rs",
+  "credit": "Pudelek (Marcin Szala)",
+  "title": "National Assembly of Serbia building (by Pudelek).JPG",
+  "he": "בניין האספה הלאומית של סרביה בבלגרד",
+  "pending": true
+ },
+ "2026-12-28|malaysia": {
+  "src": "img/2026-12-28-malaysia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kluang_-_Sultan_Ibrahim_Diamond_Jubilee_Hall_and_slides_May_2024.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "Dominic Nelson",
+  "title": "Kluang - Sultan Ibrahim Diamond Jubilee Hall and slides May 2024.jpg",
+  "he": "מלך מלזיה סולטן איברהים",
+  "pending": true
+ },
+ "2026-12-28|somalia": {
+  "src": "img/2026-12-28-somalia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hassan_Sheikh_Mohamud_with_Ilham_Aliyev_-_2025.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Press Service of the President of the Republic of Azerbaijan",
+  "title": "Hassan Sheikh Mohamud with Ilham Aliyev - 2025.jpg",
+  "he": "נשיא סומליה חסן שייח׳ מחמוד",
+  "pending": true
  }
 }
