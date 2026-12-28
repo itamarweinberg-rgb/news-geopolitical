@@ -5290,8 +5290,7 @@
   "license": "Public domain",
   "credit": "Office of U.S. President",
   "title": "President Donald Trump and First Lady Melania Trump welcome Xi Jinping and Peng Liyuan to Mar-a-Lago.jpg",
-  "he": "נשיא סין שי ג׳ינפינג והנשיא טראמפ",
-  "pending": true
+  "he": "שי ג׳ינפינג וטראמפ במאר-א-לאגו, 2017"
  },
  "2026-12-28|bangladesh": {
   "src": "img/2026-12-28-bangladesh.jpg",
@@ -5299,8 +5298,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "DelwarHossain",
   "title": "Sheikh Hasina in 2023.jpg",
-  "he": "שייח׳ חסינה, ראש ממשלת בנגלדש לשעבר",
-  "pending": true
+  "he": "שייח׳ חסינה, ראש ממשלת בנגלדש לשעבר"
  },
  "2026-12-28|gold": {
   "src": "img/2026-12-28-gold.jpg",
@@ -5308,8 +5306,7 @@
   "license": "CC BY 4.0",
   "credit": "OKJaguar",
   "title": "Gold bars from Spanish treasure ships on display at the Mel Fisher Museum, Key West, Florida.jpg",
-  "he": "מטילי זהב",
-  "pending": true
+  "he": "מטילי זהב היסטוריים"
  },
  "2026-12-28|iran": {
   "src": "img/2026-12-28-iran.jpg",
@@ -5317,26 +5314,7 @@
   "license": "CC BY 4.0",
   "credit": "khamenei.ir",
   "title": "Masoud Pezeshkian and Mohammed Shia' Al Sudani in 2025.jpg",
-  "he": "נשיא איראן מסעוד פזשכיאן",
-  "pending": true
- },
- "2026-12-28|serbia": {
-  "src": "img/2026-12-28-serbia.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:National_Assembly_of_Serbia_building_(by_Pudelek).JPG",
-  "license": "CC BY-SA 3.0 rs",
-  "credit": "Pudelek (Marcin Szala)",
-  "title": "National Assembly of Serbia building (by Pudelek).JPG",
-  "he": "בניין האספה הלאומית של סרביה בבלגרד",
-  "pending": true
- },
- "2026-12-28|malaysia": {
-  "src": "img/2026-12-28-malaysia.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Kluang_-_Sultan_Ibrahim_Diamond_Jubilee_Hall_and_slides_May_2024.jpg",
-  "license": "CC BY-SA 4.0",
-  "credit": "Dominic Nelson",
-  "title": "Kluang - Sultan Ibrahim Diamond Jubilee Hall and slides May 2024.jpg",
-  "he": "מלך מלזיה סולטן איברהים",
-  "pending": true
+  "he": "נשיא איראן מסעוד פזשכיאן עם ראש ממשלת עיראק מוחמד שיאע א-סודאני"
  },
  "2026-12-28|somalia": {
   "src": "img/2026-12-28-somalia.jpg",
@@ -5344,7 +5322,21 @@
   "license": "CC BY 4.0",
   "credit": "Press Service of the President of the Republic of Azerbaijan",
   "title": "Hassan Sheikh Mohamud with Ilham Aliyev - 2025.jpg",
-  "he": "נשיא סומליה חסן שייח׳ מחמוד",
-  "pending": true
+  "he": "נשיא סומליה חסן שייח׳ מחמוד עם נשיא אזרבייג׳ן אילהאם אלייב"
+ },
+ "2026-12-28|malaysia": {
+  "none": true
+ },
+ "2026-12-28|serbia": {
+  "none": true
+ },
+ "2026-12-28|ukraine": {
+  "none": true
+ },
+ "2026-12-28|yemen": {
+  "none": true
+ },
+ "2026-12-28|cuba": {
+  "none": true
  }
 }
