@@ -5339,22 +5339,15 @@
  "2026-12-28|cuba": {
   "none": true
  },
- "2026-12-29|ratehikes": {
-  "src": "img/2026-12-29-ratehikes.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
-  "license": "Public domain",
-  "credit": "Federalreserve",
-  "title": "Eccles Building (26088200676).jpg",
-  "he": "בניין הפדרל ריזרב בוושינגטון",
-  "pending": true
- },
  "2026-12-29|shield-americas": {
   "src": "img/2026-12-29-shield-americas.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:President_Luis_Abinader.jpg",
   "license": "Public domain",
   "credit": "U.S. Department of State",
   "title": "President Luis Abinader.jpg",
-  "he": "נשיא הרפובליקה הדומיניקנית לואיס אבינאדר",
-  "pending": true
+  "he": "נשיא הרפובליקה הדומיניקנית לואיס אבינאדר"
+ },
+ "2026-12-29|ratehikes": {
+  "none": true
  }
 }
