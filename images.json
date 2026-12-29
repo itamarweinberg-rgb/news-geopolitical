@@ -5349,5 +5349,68 @@
  },
  "2026-12-29|ratehikes": {
   "none": true
+ },
+ "2026-12-29|hormuz": {
+  "src": "img/2026-12-29-hormuz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "ITookSomePhotos",
+  "title": "Solomon Sea (oil tanker), in the Solent, England.jpg",
+  "he": "מכלית נפט בלב ים",
+  "pending": true
+ },
+ "2026-12-29|rare-earths": {
+  "src": "img/2026-12-29-rare-earths.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mountain_Pass_Rare_Earth_Mine,_Mountain_Pass,_California_(15470415247).jpg",
+  "license": "CC BY-SA 2.0",
+  "credit": "Ken Lund from Reno, Nevada, USA",
+  "title": "Mountain Pass Rare Earth Mine, Mountain Pass, California (15470415247).jpg",
+  "he": "עפרות של יסודות אדמה נדירים",
+  "pending": true
+ },
+ "2026-12-29|ukraine": {
+  "src": "img/2026-12-29-ukraine.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alexander_Stubb_2024_(3).jpg",
+  "license": "CC BY 4.0",
+  "credit": "Kynnap",
+  "title": "Alexander Stubb 2024 (3).jpg",
+  "he": "נשיא פינלנד אלכסנדר סטוב",
+  "pending": true
+ },
+ "2026-12-29|cuba": {
+  "src": "img/2026-12-29-cuba.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Miguel_D%C3%ADaz-Canel_(2018-11-02).jpg",
+  "license": "CC BY 4.0",
+  "credit": "The Russian Presidential Press and Information Office",
+  "title": "Miguel Díaz-Canel (2018-11-02).jpg",
+  "he": "נשיא קובה מיגל דיאס-קאנל",
+  "pending": true
+ },
+ "2026-12-29|bangladesh": {
+  "src": "img/2026-12-29-bangladesh.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_in_2023.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "DelwarHossain",
+  "title": "Sheikh Hasina in 2023.jpg",
+  "he": "שייח׳ חסינה",
+  "pending": true
+ },
+ "2026-12-29|ebola": {
+  "src": "img/2026-12-29-ebola.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ebola_virus_virion.jpg",
+  "license": "Public domain",
+  "credit": "CDC/Cynthia Goldsmith",
+  "title": "Ebola virus virion.jpg",
+  "he": "נגיף האבולה במיקרוסקופ אלקטרונים",
+  "pending": true
+ },
+ "2026-12-29|un-chief": {
+  "src": "img/2026-12-29-un-chief.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber_wallpaper.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Jdforrester",
+  "title": "United Nations Headquarters - Security Council chamber wallpaper.jpg",
+  "he": "אולם מועצת הביטחון של האו״ם",
+  "pending": true
  }
 }
