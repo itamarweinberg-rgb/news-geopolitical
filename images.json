@@ -5402,23 +5402,13 @@
   "title": "2026 Moscow Victory Day Parade 06.jpg",
   "he": "ראש ממשלת סלובקיה רוברט פיצו ונשיא רוסיה ולדימיר פוטין במוסקבה"
  },
- "2026-12-30|hormuz": {
-  "src": "img/2026-12-30-hormuz.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:STS004-37-716_-_Strait_of_Hormuz.jpg",
-  "license": "Public domain",
-  "credit": "NASA",
-  "title": "STS004-37-716 - Strait of Hormuz.jpg",
-  "he": "מצר הורמוז",
-  "pending": true
- },
  "2026-12-30|us-cyber": {
   "src": "img/2026-12-30-us-cyber.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Vietnamese_IT_community_Meets_Google_CEO_Sundar_Pichai_at_Hanoi04.jpg",
   "license": "CC BY 2.0",
   "credit": "Nguyen Hung Vu from Hanoi, Vietnam",
   "title": "Vietnamese IT community Meets Google CEO Sundar Pichai at Hanoi04.jpg",
-  "he": "מנכ״ל גוגל סונדאר פיצ׳אי",
-  "pending": true
+  "he": "מנכ״ל גוגל סונדאר פיצ׳אי"
  },
  "2026-12-30|chip-controls": {
   "src": "img/2026-12-30-chip-controls.jpg",
@@ -5426,8 +5416,7 @@
   "license": "CC BY-SA 3.0",
   "credit": "Martin Falbisoner",
   "title": "US Capitol west side.JPG",
-  "he": "בניין הקפיטול בוושינגטון",
-  "pending": true
+  "he": "בניין הקפיטול, משכן הקונגרס בוושינגטון"
  },
  "2026-12-30|ukraine": {
   "src": "img/2026-12-30-ukraine.jpg",
@@ -5435,16 +5424,24 @@
   "license": "CC BY 4.0",
   "credit": "President of Ukraine",
   "title": "David Arachamia.jpg",
-  "he": "דוד ארחמיה, ראש צוות המשא ומתן האוקראיני",
-  "pending": true
+  "he": "דוד ארחמיה, ראש צוות המשא ומתן האוקראיני"
+ },
+ "2026-12-30|hormuz": {
+  "none": true
  },
  "2026-12-30|yemen": {
-  "src": "img/2026-12-30-yemen.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bab-el-Mandeb,_outer_space.jpg",
-  "license": "Public domain",
-  "credit": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
-  "title": "Bab-el-Mandeb, outer space.jpg",
-  "he": "מצר באב אל-מנדב",
-  "pending": true
+  "none": true
+ },
+ "2026-12-30|ratehikes": {
+  "none": true
+ },
+ "2026-12-30|cuba": {
+  "none": true
+ },
+ "2026-12-30|japan": {
+  "none": true
+ },
+ "2026-12-30|sudan": {
+  "none": true
  }
 }
