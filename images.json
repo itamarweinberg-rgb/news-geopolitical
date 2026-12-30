@@ -5394,31 +5394,12 @@
  "2026-12-29|sudan": {
   "none": true
  },
- "2026-12-30|cuba": {
-  "src": "img/2026-12-30-cuba.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Havana_Harbor,_Cuba_-_1898.jpg",
-  "license": "Public domain",
-  "credit": "AnonymousUnknown author",
-  "title": "Havana Harbor, Cuba - 1898.jpg",
-  "he": "נמל הוואנה",
-  "pending": true
- },
- "2026-12-30|us-cyber": {
-  "src": "img/2026-12-30-us-cyber.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
-  "license": "CC BY-SA 4.0",
-  "credit": "Asoundd",
-  "title": "Googleplex HQ (cropped).jpg",
-  "he": "מטה גוגל במאונטן וויו",
-  "pending": true
- },
  "2026-12-30|eu": {
   "src": "img/2026-12-30-eu.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:2026_Moscow_Victory_Day_Parade_06.jpg",
   "license": "CC BY 4.0",
   "credit": "Office of the President of Russia",
   "title": "2026 Moscow Victory Day Parade 06.jpg",
-  "he": "ראש ממשלת סלובקיה רוברט פיצו ונשיא רוסיה ולדימיר פוטין",
-  "pending": true
+  "he": "ראש ממשלת סלובקיה רוברט פיצו ונשיא רוסיה ולדימיר פוטין במוסקבה"
  }
 }
