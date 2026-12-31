@@ -5454,5 +5454,41 @@
  },
  "2026-12-31|hormuz": {
   "none": true
+ },
+ "2026-12-31|ratehikes": {
+  "src": "img/2026-12-31-ratehikes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wall_Street_-_New_York_Stock_Exchange.jpg",
+  "license": "CC BY-SA 3.0",
+  "credit": "Carlos Delgado",
+  "title": "Wall Street - New York Stock Exchange.jpg",
+  "he": "בניין הבורסה לניירות ערך בניו יורק",
+  "pending": true
+ },
+ "2026-12-31|yemen": {
+  "src": "img/2026-12-31-yemen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kingdom_Centre,_Riyadh_(6129688934).jpg",
+  "license": "CC BY-SA 2.0",
+  "credit": "Wajahat Mahmood from Perth, Australia",
+  "title": "Kingdom Centre, Riyadh (6129688934).jpg",
+  "he": "מגדל קינגדום סנטר בריאד",
+  "pending": true
+ },
+ "2026-12-31|serbia": {
+  "src": "img/2026-12-31-serbia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Belgrade_at_night_(55664798383).jpg",
+  "license": "CC BY 4.0",
+  "credit": "Jorge Franganillo",
+  "title": "Belgrade at night (55664798383).jpg",
+  "he": "קו הרקיע של בלגרד",
+  "pending": true
+ },
+ "2026-12-31|nigeria": {
+  "src": "img/2026-12-31-nigeria.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Deputy_Secretary_Alphonso_Jackson_with_Nigeria%27s_Vice_President_Atiku_Abubakar_-_DPLA_-_9166466a2aed46998df1c431499dfb31.JPG",
+  "license": "Public domain",
+  "credit": "Department of Housing and Urban Development. Office of the Chief Human Capital O",
+  "title": "Deputy Secretary Alphonso Jackson with Nigeria's Vice President Atiku Abubakar - DPLA - 9166466a2aed46998df1c431499dfb31.JPG",
+  "he": "הפוליטיקאי הניגרי אטיקו אבובקר",
+  "pending": true
  }
 }
