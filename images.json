@@ -5443,5 +5443,23 @@
  },
  "2026-12-30|sudan": {
   "none": true
+ },
+ "2026-12-31|hormuz": {
+  "src": "img/2026-12-31-hormuz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Musandam_Peninsula_005_(30933058875).jpg",
+  "license": "CC BY 2.0",
+  "credit": "John  Crane from Prague, Czech Republic",
+  "title": "Musandam Peninsula 005 (30933058875).jpg",
+  "he": "חצי האי מוסנדם שליד מצר הורמוז",
+  "pending": true
+ },
+ "2026-12-31|ukraine": {
+  "src": "img/2026-12-31-ukraine.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_with_Gitanas_Naus%C4%97da_-_2019.jpg",
+  "license": "CC BY 4.0",
+  "credit": "https://www.president.gov.ua/",
+  "title": "Volodymyr Zelensky with Gitanas Nausėda - 2019.jpg",
+  "he": "נשיא אוקראינה וולודימיר זלנסקי",
+  "pending": true
  }
 }
