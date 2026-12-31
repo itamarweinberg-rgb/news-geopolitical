@@ -5443,5 +5443,14 @@
  },
  "2026-12-30|sudan": {
   "none": true
+ },
+ "2026-12-31|hormuz": {
+  "src": "img/2026-12-31-hormuz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Musandam_fjord.jpg",
+  "license": "CC BY 2.5",
+  "credit": "Eckhard Pecher",
+  "title": "Musandam fjord.jpg",
+  "he": "חצי האי מוסנדם שליד מצר הורמוז",
+  "pending": true
  }
 }
