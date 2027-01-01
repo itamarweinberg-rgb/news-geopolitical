@@ -5536,5 +5536,23 @@
   "credit": "Hildenbrand /MSC",
   "title": "Paul Kagame MSC 2017.jpg",
   "he": "נשיא רואנדה פול קגאמה"
+ },
+ "2027-01-01|taiwan": {
+  "src": "img/2027-01-01-taiwan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_meeting_Xi_Jinping_(2024)_2.jpg",
+  "license": "CC BY 4.0",
+  "credit": "Официальный веб-сайт Президента Российской Федерации",
+  "title": "Vladimir Putin meeting Xi Jinping (2024) 2.jpg",
+  "he": "נשיא סין שי ג׳ינפינג עם נשיא רוסיה ולדימיר פוטין",
+  "pending": true
+ },
+ "2027-01-01|ebola": {
+  "src": "img/2027-01-01-ebola.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tedros_Adhanom_Ghebreyesus_(44834995345).jpg",
+  "license": "CC BY-SA 2.0",
+  "credit": "MONUSCO Photos",
+  "title": "Tedros Adhanom Ghebreyesus (44834995345).jpg",
+  "he": "מנכ״ל ארגון הבריאות העולמי טדרוס אדהנום",
+  "pending": true
  }
 }
