@@ -5488,5 +5488,68 @@
  },
  "2026-12-31|somalia": {
   "none": true
+ },
+ "2027-01-01|ratehikes": {
+  "src": "img/2027-01-01-ratehikes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wall_Street_-_New_York_Stock_Exchange.jpg",
+  "license": "CC BY-SA 3.0",
+  "credit": "Carlos Delgado",
+  "title": "Wall Street - New York Stock Exchange.jpg",
+  "he": "בניין הבורסה לניירות ערך בניו יורק",
+  "pending": true
+ },
+ "2027-01-01|hormuz": {
+  "src": "img/2027-01-01-hormuz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "ITookSomePhotos",
+  "title": "Solomon Sea (oil tanker), in the Solent, England.jpg",
+  "he": "מכלית נפט בים",
+  "pending": true
+ },
+ "2027-01-01|chip-controls": {
+  "src": "img/2027-01-01-chip-controls.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_semiconductor_wafer_being_removed_from_processing_equipment.jpg",
+  "license": "CC BY 4.0",
+  "credit": "YouTube — Purdue Engineering",
+  "title": "A semiconductor wafer being removed from processing equipment.jpg",
+  "he": "פרוסת סיליקון עם שבבים",
+  "pending": true
+ },
+ "2027-01-01|copper": {
+  "src": "img/2027-01-01-copper.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mina_de_Chuquicamata,_Calama,_Chile,_2016-02-01,_DD_110-112_PAN.JPG",
+  "license": "CC BY-SA 4.0",
+  "credit": "Diego Delso",
+  "title": "Mina de Chuquicamata, Calama, Chile, 2016-02-01, DD 110-112 PAN.JPG",
+  "he": "מכרה הנחושת צ׳וקיקמטה בצ׳ילה",
+  "pending": true
+ },
+ "2027-01-01|shekel": {
+  "src": "img/2027-01-01-shekel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Israel.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "אורי פרקש",
+  "title": "Bank of Israel.jpg",
+  "he": "בניין בנק ישראל בירושלים",
+  "pending": true
+ },
+ "2027-01-01|agoa": {
+  "src": "img/2027-01-01-agoa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paul_Kagame_MSC_2017.jpg",
+  "license": "CC BY 3.0 de",
+  "credit": "Hildenbrand /MSC",
+  "title": "Paul Kagame MSC 2017.jpg",
+  "he": "נשיא רואנדה פול קגאמה",
+  "pending": true
+ },
+ "2027-01-01|ukraine": {
+  "src": "img/2027-01-01-ukraine.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hugging_at_exchange_of_prisoners_of_war_event_in_Ukraine,_23_May_2025_(cropped).jpg",
+  "license": "CC0",
+  "credit": "President Of Ukraine",
+  "title": "Hugging at exchange of prisoners of war event in Ukraine, 23 May 2025 (cropped).jpg",
+  "he": "חילופי שבויים בין אוקראינה לרוסיה",
+  "pending": true
  }
 }
