@@ -5565,12 +5565,9 @@
   "none": true
  },
  "2027-01-01|ai-law": {
-  "src": "img/2027-01-01-ai-law.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_NY_2014_-_Day_1_-_003_(13928728290).jpg",
-  "license": "CC BY 2.0",
-  "credit": "TechCrunch",
-  "title": "TechCrunch Disrupt NY 2014 - Day 1 - 003 (13928728290).jpg",
-  "he": "מנכ״ל OpenAI סם אלטמן",
-  "pending": true
+  "none": true
+ },
+ "2027-01-01|ukraine": {
+  "none": true
  }
 }
