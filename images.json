@@ -5552,5 +5552,32 @@
   "credit": "MONUSCO Photos",
   "title": "Tedros Adhanom Ghebreyesus (44834995345).jpg",
   "he": "מנכ״ל ארגון הבריאות העולמי טדרוס אדהנום"
+ },
+ "2027-01-01|sudan": {
+  "src": "img/2027-01-01-sudan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_of_Ethiopia_Abiy_Ahmed_Ali.jpg",
+  "license": "Public domain",
+  "credit": "Ethiopia Prime Minister's Office",
+  "title": "Prime Minister of Ethiopia Abiy Ahmed Ali.jpg",
+  "he": "ראש ממשלת אתיופיה אביי אחמד",
+  "pending": true
+ },
+ "2027-01-01|ai-law": {
+  "src": "img/2027-01-01-ai-law.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vietnamese_IT_community_Meets_Google_CEO_Sundar_Pichai_at_Hanoi04.jpg",
+  "license": "CC BY 2.0",
+  "credit": "Nguyen Hung Vu from Hanoi, Vietnam",
+  "title": "Vietnamese IT community Meets Google CEO Sundar Pichai at Hanoi04.jpg",
+  "he": "מנכ״ל גוגל סונדאר פיצ׳אי",
+  "pending": true
+ },
+ "2027-01-01|ukraine": {
+  "src": "img/2027-01-01-ukraine.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:President_Trump_and_Ukrainian_President_Zelenskyy_Clash_During_Meeting_in_Oval_Office,_Feb._28,_2025.jpg",
+  "license": "Public domain",
+  "credit": "The White House",
+  "title": "President Trump and Ukrainian President Zelenskyy Clash During Meeting in Oval Office, Feb. 28, 2025.jpg",
+  "he": "נשיא אוקראינה וולודימיר זלנסקי עם הנשיא טראמפ בבית הלבן, פברואר 2025",
+  "pending": true
  }
 }
