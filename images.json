@@ -5576,8 +5576,7 @@
   "license": "CC BY 4.0",
   "credit": "khamenei.ir",
   "title": "Mojtaba Khamenei and Ali Larijani.jpg",
-  "he": "מוג׳תבא ח׳אמנאי, המנהיג העליון של איראן",
-  "pending": true
+  "he": "מוג׳תבא ח׳אמנאי (מימין), המנהיג העליון של איראן, עם עלי לאריג׳אני"
  },
  "2027-01-02|us-warpowers": {
   "src": "img/2027-01-02-us-warpowers.jpg",
@@ -5585,8 +5584,7 @@
   "license": "Public domain",
   "credit": "United States Congress",
   "title": "Representative Hakeem Jeffries 2012.jpg",
-  "he": "חכים ג׳פריס, מנהיג הדמוקרטים בבית הנבחרים",
-  "pending": true
+  "he": "חכים ג׳פריס, מנהיג הדמוקרטים בבית הנבחרים"
  },
  "2027-01-02|shekel": {
   "src": "img/2027-01-02-shekel.jpg",
@@ -5594,25 +5592,6 @@
   "license": "CC BY-SA 4.0",
   "credit": "אורי פרקש",
   "title": "Bank of Israel.jpg",
-  "he": "בניין בנק ישראל בירושלים",
-  "pending": true
- },
- "2027-01-02|ukraine": {
-  "src": "img/2027-01-02-ukraine.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:President_Trump_and_Ukrainian_President_Zelenskyy_Clash_During_Meeting_in_Oval_Office,_Feb._28,_2025.jpg",
-  "license": "Public domain",
-  "credit": "The White House",
-  "title": "President Trump and Ukrainian President Zelenskyy Clash During Meeting in Oval Office, Feb. 28, 2025.jpg",
-  "he": "נשיא אוקראינה וולודימיר זלנסקי",
-  "pending": true
- },
- "2027-01-02|korea": {
-  "src": "img/2027-01-02-korea.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Micron_PC2700_DDR_ECC_REG.JPG",
-  "license": "Public domain",
-  "credit": "Mixabest",
-  "title": "Micron PC2700 DDR ECC REG.JPG",
-  "he": "מודול של שבבי זיכרון",
-  "pending": true
+  "he": "בניין בנק ישראל בירושלים"
  }
 }
