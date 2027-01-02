@@ -40,9 +40,15 @@ def candidates(query):
     # most results come back with no imageinfo and would be skipped.
     found, cont = {}, {}
     for _ in range(8):
-        data = json.loads(get(API + "?" + urllib.parse.urlencode({**params, **cont})))
-        if "error" in data:
-            raise RuntimeError(f"Commons API: {data['error'].get('code')}")
+        # An overloaded search answers HTTP 200 with an "error" body: wait and ask again.
+        for attempt in range(5):
+            data = json.loads(get(API + "?" + urllib.parse.urlencode({**params, **cont})))
+            if "error" not in data:
+                break
+            print("  Commons API error:", data["error"].get("code"))
+            if attempt == 4:
+                raise RuntimeError(f"Commons API: {data['error'].get('code')}")
+            time.sleep(8 * (attempt + 1))
         for pid, p in data.get("query", {}).get("pages", {}).items():
             found.setdefault(pid, {}).update(p)
         # A "gsroffset" would only bring further search results, which are not needed.
