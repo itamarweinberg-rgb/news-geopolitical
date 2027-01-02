@@ -5625,5 +5625,50 @@
   "credit": "C. Spille/pcgameshardware.de",
   "title": "AMD Fiji GPU package with GPU, HBM memory and interposer.jpg",
   "he": "מעבד גרפי של AMD שמשולבים בו שבבי זיכרון מהיר (HBM)"
+ },
+ "2027-01-02|hormuz": {
+  "src": "img/2027-01-02-hormuz.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg",
+  "license": "CC BY-SA 4.0",
+  "credit": "ITookSomePhotos",
+  "title": "Solomon Sea (oil tanker), in the Solent, England.jpg",
+  "he": "מכלית נפט בים",
+  "pending": true
+ },
+ "2027-01-02|gulf": {
+  "src": "img/2027-01-02-gulf.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_state_visit_to_Saudi_Arabia,_2025-05-13_P20250513DT-0172.jpg",
+  "license": "Public domain",
+  "credit": "The White House",
+  "title": "Donald Trump state visit to Saudi Arabia, 2025-05-13 P20250513DT-0172.jpg",
+  "he": "יורש העצר הסעודי מוחמד בן סלמאן",
+  "pending": true
+ },
+ "2027-01-02|trade": {
+  "src": "img/2027-01-02-trade.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:P20250410MR-1347_President_Donald_Trump_Holds_a_Cabinet_Meeting.jpg",
+  "license": "Public domain",
+  "credit": "The White House",
+  "title": "P20250410MR-1347 President Donald Trump Holds a Cabinet Meeting.jpg",
+  "he": "נציג הסחר האמריקאי ג׳יימיסון גריר",
+  "pending": true
+ },
+ "2027-01-02|taiwan": {
+  "src": "img/2027-01-02-taiwan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Former_U.S._Vice_President_Mike_Pence_meets_with_Taiwan_President_Lai_Ching-te,_2025_(54271236999).jpg",
+  "license": "CC BY 2.0",
+  "credit": "總統府 (Office of the President of Taiwan)",
+  "title": "Former U.S. Vice President Mike Pence meets with Taiwan President Lai Ching-te, 2025 (54271236999).jpg",
+  "he": "נשיא טייוואן לאי צ׳ינג-דה",
+  "pending": true
+ },
+ "2027-01-02|china-economy": {
+  "src": "img/2027-01-02-china-economy.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Electronics_factory_in_Shenzhen.jpg",
+  "license": "CC BY 2.0",
+  "credit": "Steve Jurvetson from Menlo Park, USA",
+  "title": "Electronics factory in Shenzhen.jpg",
+  "he": "עובדים במפעל אלקטרוניקה בשנג׳ן",
+  "pending": true
  }
 }
