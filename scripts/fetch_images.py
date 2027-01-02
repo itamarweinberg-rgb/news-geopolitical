@@ -36,8 +36,22 @@ def candidates(query):
         "gsrsearch": f"filetype:bitmap {query}", "gsrlimit": 20,
         "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 800,
     }
-    data = json.loads(get(API + "?" + urllib.parse.urlencode(params)))
-    pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+    # Long metadata is split over several responses ("continue"); without following it,
+    # most results come back with no imageinfo and would be skipped.
+    found, cont = {}, {}
+    for _ in range(8):
+        data = json.loads(get(API + "?" + urllib.parse.urlencode({**params, **cont})))
+        if "error" in data:
+            raise RuntimeError(f"Commons API: {data['error'].get('code')}")
+        for pid, p in data.get("query", {}).get("pages", {}).items():
+            found.setdefault(pid, {}).update(p)
+        # A "gsroffset" would only bring further search results, which are not needed.
+        cont = data.get("continue", {})
+        time.sleep(1)
+        if "iistart" not in cont and "iicontinue" not in cont:
+            break
+    pages = sorted(found.values(), key=lambda p: p.get("index", 99))
+    print(f"  {query!r}: {len(pages)} results, {sum('imageinfo' in p for p in pages)} with info")
     for p in pages:
         ii = (p.get("imageinfo") or [{}])[0]
         meta = ii.get("extmetadata", {})

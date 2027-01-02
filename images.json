@@ -5610,23 +5610,13 @@
   "title": "Visit of Volker Türk, United Nations High Commissioner for Human Rights, to the EC (P-065271-00-19).jpg",
   "he": "נציב זכויות האדם של האו״ם פולקר טורק (משמאל)"
  },
- "2027-01-02|hormuz": {
-  "src": "img/2027-01-02-hormuz.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:USS_Gerald_R._Ford_(CVN_78)_Right_of_Visit_Boarding_Operation_-_260107-N-IQ220-1082.jpg",
-  "license": "Public domain",
-  "credit": "USN  Petty Officer 2nd Class Gladjimi Balisage",
-  "title": "USS Gerald R. Ford (CVN 78) Right of Visit Boarding Operation - 260107-N-IQ220-1082.jpg",
-  "he": "מכלית נפט בים",
-  "pending": true
- },
  "2027-01-02|cuba": {
   "src": "img/2027-01-02-cuba.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Miguel_D%C3%ADaz-Canel_(2018-11-02).jpg",
   "license": "CC BY 4.0",
   "credit": "The Russian Presidential Press and Information Office",
   "title": "Miguel Díaz-Canel (2018-11-02).jpg",
-  "he": "נשיא קובה מיגל דיאס-קאנל",
-  "pending": true
+  "he": "נשיא קובה מיגל דיאס-קאנל"
  },
  "2027-01-02|korea": {
   "src": "img/2027-01-02-korea.jpg",
@@ -5634,7 +5624,6 @@
   "license": "CC BY-SA 4.0",
   "credit": "C. Spille/pcgameshardware.de",
   "title": "AMD Fiji GPU package with GPU, HBM memory and interposer.jpg",
-  "he": "שבבי זיכרון של SK היניקס",
-  "pending": true
+  "he": "מעבד גרפי של AMD שמשולבים בו שבבי זיכרון מהיר (HBM)"
  }
 }
