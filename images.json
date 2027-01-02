@@ -5632,8 +5632,7 @@
   "license": "CC BY-SA 4.0",
   "credit": "ITookSomePhotos",
   "title": "Solomon Sea (oil tanker), in the Solent, England.jpg",
-  "he": "מכלית נפט בים",
-  "pending": true
+  "he": "מכלית נפט בים"
  },
  "2027-01-02|gulf": {
   "src": "img/2027-01-02-gulf.jpg",
@@ -5641,17 +5640,7 @@
   "license": "Public domain",
   "credit": "The White House",
   "title": "Donald Trump state visit to Saudi Arabia, 2025-05-13 P20250513DT-0172.jpg",
-  "he": "יורש העצר הסעודי מוחמד בן סלמאן",
-  "pending": true
- },
- "2027-01-02|trade": {
-  "src": "img/2027-01-02-trade.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:P20250410MR-1347_President_Donald_Trump_Holds_a_Cabinet_Meeting.jpg",
-  "license": "Public domain",
-  "credit": "The White House",
-  "title": "P20250410MR-1347 President Donald Trump Holds a Cabinet Meeting.jpg",
-  "he": "נציג הסחר האמריקאי ג׳יימיסון גריר",
-  "pending": true
+  "he": "יורש העצר הסעודי מוחמד בן סלמאן (מימין לטראמפ) בביקור הנשיא האמריקאי בסעודיה, מאי 2025"
  },
  "2027-01-02|taiwan": {
   "src": "img/2027-01-02-taiwan.jpg",
@@ -5659,8 +5648,7 @@
   "license": "CC BY 2.0",
   "credit": "總統府 (Office of the President of Taiwan)",
   "title": "Former U.S. Vice President Mike Pence meets with Taiwan President Lai Ching-te, 2025 (54271236999).jpg",
-  "he": "נשיא טייוואן לאי צ׳ינג-דה",
-  "pending": true
+  "he": "נשיא טייוואן לאי צ׳ינג-דה (מימין) עם סגן נשיא ארה״ב לשעבר מייק פנס"
  },
  "2027-01-02|china-economy": {
   "src": "img/2027-01-02-china-economy.jpg",
@@ -5668,7 +5656,6 @@
   "license": "CC BY 2.0",
   "credit": "Steve Jurvetson from Menlo Park, USA",
   "title": "Electronics factory in Shenzhen.jpg",
-  "he": "עובדים במפעל אלקטרוניקה בשנג׳ן",
-  "pending": true
+  "he": "עובדים במפעל אלקטרוניקה בשנג׳ן"
  }
 }
